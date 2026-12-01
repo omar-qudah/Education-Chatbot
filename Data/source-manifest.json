@@ -1,0 +1,335 @@
+{
+  "checkedOn": "2026-12-01",
+  "seedSha256": "7432fc6615469694a0bb2adb2899cfb37df358042eaba67f0921c294ba2a58fe",
+  "sources": [
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/4-key-terms",
+      "title": "OpenStax biology 2e · Chapter 4 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 20
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/5-key-terms",
+      "title": "OpenStax biology 2e · Chapter 5 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 16
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/2-key-terms",
+      "title": "OpenStax biology 2e · Chapter 2 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 19
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/3-key-terms",
+      "title": "OpenStax biology 2e · Chapter 3 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 16
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/1-key-terms",
+      "title": "OpenStax biology 2e · Chapter 1 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 19
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/6-key-terms",
+      "title": "OpenStax biology 2e · Chapter 6 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 15
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/7-key-terms",
+      "title": "OpenStax biology 2e · Chapter 7 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 14
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/10-key-terms",
+      "title": "OpenStax biology 2e · Chapter 10 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 15
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/8-key-terms",
+      "title": "OpenStax biology 2e · Chapter 8 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 13
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/9-key-terms",
+      "title": "OpenStax biology 2e · Chapter 9 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 14
+    },
+    {
+      "url": "https://openstax.org/books/college-algebra-2e/pages/5-key-terms",
+      "title": "OpenStax college algebra 2e · Chapter 5 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 13
+    },
+    {
+      "url": "https://openstax.org/books/college-algebra-2e/pages/3-key-terms",
+      "title": "OpenStax college algebra 2e · Chapter 3 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 15
+    },
+    {
+      "url": "https://openstax.org/books/college-algebra-2e/pages/2-key-terms",
+      "title": "OpenStax college algebra 2e · Chapter 2 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 14
+    },
+    {
+      "url": "https://openstax.org/books/college-algebra-2e/pages/4-key-terms",
+      "title": "OpenStax college algebra 2e · Chapter 4 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 14
+    },
+    {
+      "url": "https://openstax.org/books/college-algebra-2e/pages/1-key-terms",
+      "title": "OpenStax college algebra 2e · Chapter 1 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 21
+    },
+    {
+      "url": "https://openstax.org/books/college-algebra-2e/pages/6-key-terms",
+      "title": "OpenStax college algebra 2e · Chapter 6 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 14
+    },
+    {
+      "url": "https://openstax.org/books/college-algebra-2e/pages/7-key-terms",
+      "title": "OpenStax college algebra 2e · Chapter 7 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 13
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-key-terms",
+      "title": "OpenStax introductory statistics 2e · Chapter 1 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 13
+    },
+    {
+      "url": "https://openstax.org/books/college-algebra-2e/pages/8-key-terms",
+      "title": "OpenStax college algebra 2e · Chapter 8 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 13
+    },
+    {
+      "url": "https://openstax.org/books/college-algebra-2e/pages/9-key-terms",
+      "title": "OpenStax college algebra 2e · Chapter 9 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 13
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-key-terms",
+      "title": "OpenStax introductory statistics 2e · Chapter 3 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 12
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/5-key-terms",
+      "title": "OpenStax introductory statistics 2e · Chapter 5 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 5
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-key-terms",
+      "title": "OpenStax introductory statistics 2e · Chapter 2 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 18
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-key-terms",
+      "title": "OpenStax introductory statistics 2e · Chapter 4 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 13
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/6-key-terms",
+      "title": "OpenStax introductory statistics 2e · Chapter 6 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 3
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/7-key-terms",
+      "title": "OpenStax introductory statistics 2e · Chapter 7 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 3
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/8-key-terms",
+      "title": "OpenStax introductory statistics 2e · Chapter 8 key terms",
+      "license": "CC BY-NC-SA 4.0",
+      "verifiedOn": "2026-12-01",
+      "entries": 9
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Array",
+      "title": "MDN Web Docs · array",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Function",
+      "title": "MDN Web Docs · programming function",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Boolean",
+      "title": "MDN Web Docs · Boolean",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Variable",
+      "title": "MDN Web Docs · variable",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Algorithm",
+      "title": "MDN Web Docs · algorithm",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Recursion",
+      "title": "MDN Web Docs · recursion",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/API",
+      "title": "MDN Web Docs · API",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/HTML",
+      "title": "MDN Web Docs · HTML",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Object",
+      "title": "MDN Web Docs · object",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Loop",
+      "title": "MDN Web Docs · loop",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/SQL",
+      "title": "MDN Web Docs · SQL",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+      "title": "MDN Web Docs · database",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/CSS",
+      "title": "MDN Web Docs · CSS",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/JavaScript",
+      "title": "MDN Web Docs · JavaScript",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/OOP",
+      "title": "MDN Web Docs · object-oriented programming",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/HTTP",
+      "title": "MDN Web Docs · HTTP",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/String",
+      "title": "MDN Web Docs · string",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Data_structure",
+      "title": "MDN Web Docs · data structure",
+      "license": "CC BY-SA 2.5 · original summary and Arabic adaptation",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    },
+    {
+      "url": "https://lsc.cornell.edu/how-to-study/studying-for-and-taking-exams/",
+      "title": "Cornell University Learning Strategies Center · Studying for and taking exams",
+      "license": "Original paraphrased guidance; source linked",
+      "verifiedOn": "2026-12-01",
+      "entries": 12
+    },
+    {
+      "url": "https://openstax.org/subjects",
+      "title": "OpenStax · Free textbooks by subject",
+      "license": "Original factual summary",
+      "verifiedOn": "2026-12-01",
+      "entries": 2
+    }
+  ]
+}

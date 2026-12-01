@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "EducationChatbot": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "http://localhost:5101",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_ROOT": "C:\\Users\\user\\AppData\\Local\\Chatbots\\dotnet",
+        "DOTNET_ROOT_X64": "C:\\Users\\user\\AppData\\Local\\Chatbots\\dotnet"
+      }
+    }
+  }
+}
