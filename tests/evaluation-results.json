@@ -1,0 +1,72 @@
+{
+  "project": "EducationChatbot",
+  "scenarioCount": 122,
+  "totalTurns": 132,
+  "correctTurns": 132,
+  "accuracyPercent": 100,
+  "knowledgeIntentAccuracyPercent": 100,
+  "rejectionAccuracyPercent": 100,
+  "calculationAccuracyPercent": 100,
+  "categories": {
+    "knowledge": {
+      "correct": 90,
+      "total": 90
+    },
+    "rejection": {
+      "correct": 12,
+      "total": 12
+    },
+    "spelling": {
+      "correct": 3,
+      "total": 3
+    },
+    "comparison": {
+      "correct": 2,
+      "total": 2
+    },
+    "calculation": {
+      "correct": 8,
+      "total": 8
+    },
+    "validation": {
+      "correct": 1,
+      "total": 1
+    },
+    "context": {
+      "correct": 5,
+      "total": 5
+    },
+    "decision": {
+      "correct": 6,
+      "total": 6
+    },
+    "slots": {
+      "correct": 2,
+      "total": 2
+    },
+    "system": {
+      "correct": 3,
+      "total": 3
+    }
+  },
+  "latencyMs": {
+    "median": 105.9768,
+    "p95": 239.2804
+  },
+  "fixtureSha256": "35699aa3bd893a463b0f6c9db92499a81743e94fa28bb431d5e075eba4e8facc",
+  "evaluatedAt": "2026-12-01T23:15:07.063Z",
+  "limitations": "Human-authored regression scenarios. Expected labels are never sent to the engine. No test text is imported into the knowledge base. Reused during debugging; not an external blind benchmark.",
+  "failures": [],
+  "notVerbatimInDatabase": 124,
+  "databaseMetrics": {
+    "intents": 376,
+    "bilingualIntents": 197,
+    "questions": 573,
+    "uniqueExpressions": {
+      "en": 2021,
+      "ar": 2118
+    },
+    "totalUniqueExpressions": 4139,
+    "sources": 66
+  }
+}

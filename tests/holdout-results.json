@@ -1,0 +1,56 @@
+{
+  "project": "EducationChatbot",
+  "scenarioCount": 40,
+  "totalTurns": 40,
+  "correctTurns": 39,
+  "accuracyPercent": 97.5,
+  "knowledgeIntentAccuracyPercent": 96.67,
+  "rejectionAccuracyPercent": 100,
+  "calculationAccuracyPercent": 100,
+  "categories": {
+    "knowledge": {
+      "correct": 29,
+      "total": 30
+    },
+    "rejection": {
+      "correct": 4,
+      "total": 4
+    },
+    "calculation": {
+      "correct": 6,
+      "total": 6
+    }
+  },
+  "latencyMs": {
+    "median": 94.7709,
+    "p95": 212.7237
+  },
+  "fixtureSha256": "3cbc8b4db5c8ec0aad24f9b351efb98f8b1b05c8ac99a36535911e8d619f947e",
+  "evaluatedAt": "2026-12-01T23:16:53.978Z",
+  "limitations": "Additional 40-case one-pass evaluation authored after the rule engine was frozen. Not imported as training or knowledge. No tuning was done against these results. Small authored sample, not a population estimate.",
+  "failures": [
+    {
+      "scenario": "holdout-0-ar",
+      "text": "فهمني المعامل تبع الجبر",
+      "expected": "coefficient",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    }
+  ],
+  "notVerbatimInDatabase": 36,
+  "databaseMetrics": {
+    "intents": 376,
+    "bilingualIntents": 197,
+    "questions": 573,
+    "uniqueExpressions": {
+      "en": 2021,
+      "ar": 2118
+    },
+    "totalUniqueExpressions": 4139,
+    "sources": 66
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "description": "Additional 40-case one-pass evaluation authored after the rule engine was frozen. Not imported as training or knowledge. No tuning was done against these results. Small authored sample, not a population estimate.",
+  "scenarios": [
+    {
+      "id": "holdout-0-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Can you clarify coefficient in algebra",
+          "expected": "coefficient"
+        }
+      ]
+    },
+    {
+      "id": "holdout-0-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "فهمني المعامل تبع الجبر",
+          "expected": "coefficient"
+        }
+      ]
+    },
+    {
+      "id": "holdout-1-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain polynomial degree",
+          "expected": "degree"
+        }
+      ]
+    },
+    {
+      "id": "holdout-1-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "درجة كثيرة الحدود شو معناها",
+          "expected": "degree"
+        }
+      ]
+    },
+    {
+      "id": "holdout-2-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What does absolute maximum mean",
+          "expected": "absolute maximum"
+        }
+      ]
+    },
+    {
+      "id": "holdout-2-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "القيمة العظمى المطلقة شو المقصود فيها",
+          "expected": "absolute maximum"
+        }
+      ]
+    },
+    {
+      "id": "holdout-3-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "I need an explanation of axis of symmetry",
+          "expected": "axis of symmetry"
+        }
+      ]
+    },
+    {
+      "id": "holdout-3-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "ممكن شرح محور التماثل",
+          "expected": "axis of symmetry"
+        }
+      ]
+    },
+    {
+      "id": "holdout-4-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain correlation coefficient simply",
+          "expected": "correlation coefficient"
+        }
+      ]
+    },
+    {
+      "id": "holdout-4-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "فهمني معامل الارتباط بشكل بسيط",
+          "expected": "correlation coefficient"
+        }
+      ]
+    },
+    {
+      "id": "holdout-5-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Please define interpolation for me",
+          "expected": "interpolation"
+        }
+      ]
+    },
+    {
+      "id": "holdout-5-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "احكيلي عن الاستيفاء",
+          "expected": "interpolation"
+        }
+      ]
+    },
+    {
+      "id": "holdout-6-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What does dependent variable mean",
+          "expected": "dependent variable"
+        }
+      ]
+    },
+    {
+      "id": "holdout-6-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "المتغير التابع شو هو",
+          "expected": "dependent variable"
+        }
+      ]
+    },
+    {
+      "id": "holdout-7-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Tell me the meaning of parallel lines",
+          "expected": "parallel lines"
+        }
+      ]
+    },
+    {
+      "id": "holdout-7-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "وضحلي المستقيمان المتوازيان",
+          "expected": "parallel lines"
+        }
+      ]
+    },
+    {
+      "id": "holdout-8-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is a distance formula",
+          "expected": "distance formula"
+        }
+      ]
+    },
+    {
+      "id": "holdout-8-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "اشرح قانون المسافة للمبتدئين",
+          "expected": "distance formula"
+        }
+      ]
+    },
+    {
+      "id": "holdout-9-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What does composite function mean",
+          "expected": "composite function"
+        }
+      ]
+    },
+    {
+      "id": "holdout-9-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "ممكن تعريف الدالة المركبة",
+          "expected": "composite function"
+        }
+      ]
+    },
+    {
+      "id": "holdout-10-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain even function please",
+          "expected": "even function"
+        }
+      ]
+    },
+    {
+      "id": "holdout-10-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو المقصود بالدالة الزوجية",
+          "expected": "even function"
+        }
+      ]
+    },
+    {
+      "id": "holdout-11-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is a continuous function",
+          "expected": "continuous function"
+        }
+      ]
+    },
+    {
+      "id": "holdout-11-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "فهمني الدالة المتصلة",
+          "expected": "continuous function"
+        }
+      ]
+    },
+    {
+      "id": "holdout-12-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Define complex plane briefly",
+          "expected": "complex plane"
+        }
+      ]
+    },
+    {
+      "id": "holdout-12-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو تعريف المستوى المركب",
+          "expected": "complex plane"
+        }
+      ]
+    },
+    {
+      "id": "holdout-13-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the meaning of complex conjugate",
+          "expected": "complex conjugate"
+        }
+      ]
+    },
+    {
+      "id": "holdout-13-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "المرافق المركب شو بيعني",
+          "expected": "complex conjugate"
+        }
+      ]
+    },
+    {
+      "id": "holdout-14-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Describe completing the square",
+          "expected": "completing the square"
+        }
+      ]
+    },
+    {
+      "id": "holdout-14-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف افهم إكمال المربع",
+          "expected": "completing the square"
+        }
+      ]
+    },
+    {
+      "id": "outside-0",
+      "kind": "rejection",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Who directed this movie",
+          "expected": [
+            "system.unknown",
+            "system.out_of_domain",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "outside-1",
+      "kind": "rejection",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو طبخة بكرا",
+          "expected": [
+            "system.unknown",
+            "system.out_of_domain",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "outside-2",
+      "kind": "rejection",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do I repair a refrigerator",
+          "expected": [
+            "system.unknown",
+            "system.out_of_domain",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "outside-3",
+      "kind": "rejection",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "سيرة حياة لاعب كرة قدم",
+          "expected": [
+            "system.unknown",
+            "system.out_of_domain",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "math-0",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate 7 * (8 + 2)",
+          "expected": "calc.arithmetic",
+          "values": {
+            "result": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "math-1",
+      "kind": "calculation",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "احسب ٩ * ٩",
+          "expected": "calc.arithmetic",
+          "values": {
+            "result": 81
+          }
+        }
+      ]
+    },
+    {
+      "id": "math-2",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate mean 10 20 30 40",
+          "expected": "calc.mean",
+          "values": {
+            "result": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "math-3",
+      "kind": "calculation",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "احسب الوسيط ١ ٩ ٥",
+          "expected": "calc.median",
+          "values": {
+            "result": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "math-4",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate rectangle area length 7 width 9",
+          "expected": "calc.rectangle",
+          "values": {
+            "area": 63
+          }
+        }
+      ]
+    },
+    {
+      "id": "math-5",
+      "kind": "calculation",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "احسب نسبة ١٢% من ٢٥٠",
+          "expected": "calc.percentage",
+          "values": {
+            "result": 30
+          }
+        }
+      ]
+    }
+  ]
+}

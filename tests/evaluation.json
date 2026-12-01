@@ -1,0 +1,1486 @@
+{
+  "description": "Human-authored regression scenarios. Expected labels are never sent to the engine. No test text is imported into the knowledge base. Reused during debugging; not an external blind benchmark.",
+  "scenarios": [
+    {
+      "id": "concept-0-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe an algorithm for a beginner",
+          "expected": "algorithm"
+        }
+      ]
+    },
+    {
+      "id": "concept-0-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني الخوارزمية بطريقة سهلة",
+          "expected": "algorithm"
+        }
+      ]
+    },
+    {
+      "id": "concept-1-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "How does a programming loop work",
+          "expected": "loop"
+        }
+      ]
+    },
+    {
+      "id": "concept-1-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فكرة اللوب بالبرمجة",
+          "expected": "loop"
+        }
+      ]
+    },
+    {
+      "id": "concept-2-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Please describe arrays in programming",
+          "expected": "array"
+        }
+      ]
+    },
+    {
+      "id": "concept-2-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "الاراي بالبرمجة شو فكرتها",
+          "expected": "array"
+        }
+      ]
+    },
+    {
+      "id": "concept-3-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a programming function do",
+          "expected": "programming function"
+        }
+      ]
+    },
+    {
+      "id": "concept-3-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "الفنكشن البرمجية شو بتعمل",
+          "expected": "programming function"
+        }
+      ]
+    },
+    {
+      "id": "concept-4-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "I need a short explanation of recursion",
+          "expected": "recursion"
+        }
+      ]
+    },
+    {
+      "id": "concept-4-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "وضحلي الاستدعاء الذاتي بشكل مبسط",
+          "expected": "recursion"
+        }
+      ]
+    },
+    {
+      "id": "concept-5-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a variable do in code",
+          "expected": "variable"
+        }
+      ]
+    },
+    {
+      "id": "concept-5-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو يعني متغير بالبرنامج",
+          "expected": "variable"
+        }
+      ]
+    },
+    {
+      "id": "concept-6-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Describe Boolean values for a beginner",
+          "expected": "Boolean"
+        }
+      ]
+    },
+    {
+      "id": "concept-6-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني القيمة المنطقية بشكل مبسط",
+          "expected": "Boolean"
+        }
+      ]
+    },
+    {
+      "id": "concept-7-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Tell me about the SQL language briefly",
+          "expected": "SQL"
+        }
+      ]
+    },
+    {
+      "id": "concept-7-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو شغلة لغة SQL",
+          "expected": "SQL"
+        }
+      ]
+    },
+    {
+      "id": "concept-8-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a database do",
+          "expected": "database"
+        }
+      ]
+    },
+    {
+      "id": "concept-8-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "احكيلي فكرة قاعدة البيانات",
+          "expected": "database"
+        }
+      ]
+    },
+    {
+      "id": "concept-9-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What is HTML used for",
+          "expected": "HTML"
+        }
+      ]
+    },
+    {
+      "id": "concept-9-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو شغلة HTML بالويب",
+          "expected": "HTML"
+        }
+      ]
+    },
+    {
+      "id": "concept-10-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What is CSS used for",
+          "expected": "CSS"
+        }
+      ]
+    },
+    {
+      "id": "concept-10-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فايدة CSS بالموقع",
+          "expected": "CSS"
+        }
+      ]
+    },
+    {
+      "id": "concept-11-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe JavaScript briefly",
+          "expected": "JavaScript"
+        }
+      ]
+    },
+    {
+      "id": "concept-11-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "جافا سكربت شو فكرتها",
+          "expected": "JavaScript"
+        }
+      ]
+    },
+    {
+      "id": "concept-12-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does JSON mean in software",
+          "expected": "JSON"
+        }
+      ]
+    },
+    {
+      "id": "concept-12-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني صيغة JSON",
+          "expected": "JSON"
+        }
+      ]
+    },
+    {
+      "id": "concept-13-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does DNS do",
+          "expected": "DNS"
+        }
+      ]
+    },
+    {
+      "id": "concept-13-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو شغلة نظام DNS",
+          "expected": "DNS"
+        }
+      ]
+    },
+    {
+      "id": "concept-14-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe HTTPS briefly",
+          "expected": "HTTPS"
+        }
+      ]
+    },
+    {
+      "id": "concept-14-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو يعني بروتوكول HTTPS",
+          "expected": "HTTPS"
+        }
+      ]
+    },
+    {
+      "id": "concept-15-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does encryption mean",
+          "expected": "Encryption"
+        }
+      ]
+    },
+    {
+      "id": "concept-15-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني التشفير بشكل مبسط",
+          "expected": "Encryption"
+        }
+      ]
+    },
+    {
+      "id": "concept-16-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What is variable scope",
+          "expected": "Scope"
+        }
+      ]
+    },
+    {
+      "id": "concept-16-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "وضحلي نطاق المتغير",
+          "expected": "Scope"
+        }
+      ]
+    },
+    {
+      "id": "concept-17-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What is the arithmetic average of data",
+          "expected": "Mean"
+        }
+      ]
+    },
+    {
+      "id": "concept-17-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو المقصود بالمتوسط الحسابي للبيانات",
+          "expected": "Mean"
+        }
+      ]
+    },
+    {
+      "id": "concept-18-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Describe the middle value in sorted data",
+          "expected": "Median"
+        }
+      ]
+    },
+    {
+      "id": "concept-18-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو يعني القيمة الوسطى بالبيانات",
+          "expected": "Median"
+        }
+      ]
+    },
+    {
+      "id": "concept-19-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does the most frequent value mean",
+          "expected": "Mode"
+        }
+      ]
+    },
+    {
+      "id": "concept-19-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو المقصود بأكثر قيمة تكرارا",
+          "expected": "Mode"
+        }
+      ]
+    },
+    {
+      "id": "concept-20-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe conditional probability",
+          "expected": "Conditional Probability"
+        }
+      ]
+    },
+    {
+      "id": "concept-20-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "وضحلي الاحتمال الشرطي",
+          "expected": "Conditional Probability"
+        }
+      ]
+    },
+    {
+      "id": "concept-21-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What are independent events in probability",
+          "expected": "Independent Events"
+        }
+      ]
+    },
+    {
+      "id": "concept-21-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني الأحداث المستقلة",
+          "expected": "Independent Events"
+        }
+      ]
+    },
+    {
+      "id": "concept-22-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Describe a normal distribution briefly",
+          "expected": "Normal Distribution"
+        }
+      ]
+    },
+    {
+      "id": "concept-22-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فكرة التوزيع الطبيعي",
+          "expected": "Normal Distribution"
+        }
+      ]
+    },
+    {
+      "id": "concept-23-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a correlation coefficient measure",
+          "expected": "correlation coefficient"
+        }
+      ]
+    },
+    {
+      "id": "concept-23-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "وضحلي معامل الارتباط",
+          "expected": "correlation coefficient"
+        }
+      ]
+    },
+    {
+      "id": "concept-24-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Give a short explanation of an equation",
+          "expected": "equation"
+        }
+      ]
+    },
+    {
+      "id": "concept-24-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني المعادلة بشكل مبسط",
+          "expected": "equation"
+        }
+      ]
+    },
+    {
+      "id": "concept-25-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What is a function in mathematics",
+          "expected": "function"
+        }
+      ]
+    },
+    {
+      "id": "concept-25-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو هي الدالة بالرياضيات",
+          "expected": "function"
+        }
+      ]
+    },
+    {
+      "id": "concept-26-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Explain the exponent of a number",
+          "expected": "exponent"
+        }
+      ]
+    },
+    {
+      "id": "concept-26-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "وضحلي الأس بالرياضيات",
+          "expected": "exponent"
+        }
+      ]
+    },
+    {
+      "id": "concept-27-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a logarithm mean",
+          "expected": "logarithm"
+        }
+      ]
+    },
+    {
+      "id": "concept-27-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني اللوغاريتم",
+          "expected": "logarithm"
+        }
+      ]
+    },
+    {
+      "id": "concept-28-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe the quadratic discriminant",
+          "expected": "discriminant"
+        }
+      ]
+    },
+    {
+      "id": "concept-28-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو المقصود بالمميز بالمعادلة التربيعية",
+          "expected": "discriminant"
+        }
+      ]
+    },
+    {
+      "id": "concept-29-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a determinant mean for a matrix",
+          "expected": "determinant"
+        }
+      ]
+    },
+    {
+      "id": "concept-29-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني المحدد للمصفوفة",
+          "expected": "determinant"
+        }
+      ]
+    },
+    {
+      "id": "concept-30-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Describe an arithmetic sequence briefly",
+          "expected": "arithmetic sequence"
+        }
+      ]
+    },
+    {
+      "id": "concept-30-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فكرة المتتالية الحسابية",
+          "expected": "arithmetic sequence"
+        }
+      ]
+    },
+    {
+      "id": "concept-31-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does the distance formula do",
+          "expected": "distance formula"
+        }
+      ]
+    },
+    {
+      "id": "concept-31-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "وضحلي قانون المسافة",
+          "expected": "distance formula"
+        }
+      ]
+    },
+    {
+      "id": "concept-32-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe an atom briefly",
+          "expected": "atom"
+        }
+      ]
+    },
+    {
+      "id": "concept-32-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني الذرة بشكل مبسط",
+          "expected": "atom"
+        }
+      ]
+    },
+    {
+      "id": "concept-33-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What is a cell in biology",
+          "expected": "cell"
+        }
+      ]
+    },
+    {
+      "id": "concept-33-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو هي الخلية بالأحياء",
+          "expected": "cell"
+        }
+      ]
+    },
+    {
+      "id": "concept-34-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe diffusion briefly",
+          "expected": "diffusion"
+        }
+      ]
+    },
+    {
+      "id": "concept-34-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "وضحلي الانتشار بالأحياء",
+          "expected": "diffusion"
+        }
+      ]
+    },
+    {
+      "id": "concept-35-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does an enzyme do",
+          "expected": "enzyme"
+        }
+      ]
+    },
+    {
+      "id": "concept-35-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو شغلة الإنزيم",
+          "expected": "enzyme"
+        }
+      ]
+    },
+    {
+      "id": "concept-36-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe a chromosome",
+          "expected": "chromosome"
+        }
+      ]
+    },
+    {
+      "id": "concept-36-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني الكروموسوم",
+          "expected": "chromosome"
+        }
+      ]
+    },
+    {
+      "id": "concept-37-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What is the role of a chloroplast",
+          "expected": "chloroplast"
+        }
+      ]
+    },
+    {
+      "id": "concept-37-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فايدة البلاستيدة الخضراء",
+          "expected": "chloroplast"
+        }
+      ]
+    },
+    {
+      "id": "concept-38-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does ATP mean in a cell",
+          "expected": "ATP"
+        }
+      ]
+    },
+    {
+      "id": "concept-38-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فايدة أدينوسين ثلاثي الفوسفات",
+          "expected": "ATP"
+        }
+      ]
+    },
+    {
+      "id": "concept-39-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does an acid mean in chemistry",
+          "expected": "acid"
+        }
+      ]
+    },
+    {
+      "id": "concept-39-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني الحمض بالكيمياء",
+          "expected": "acid"
+        }
+      ]
+    },
+    {
+      "id": "concept-40-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe a buffer in chemistry",
+          "expected": "buffer"
+        }
+      ]
+    },
+    {
+      "id": "concept-40-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فكرة المحلول المنظم",
+          "expected": "buffer"
+        }
+      ]
+    },
+    {
+      "id": "concept-41-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Describe active recall for studying",
+          "expected": "active recall"
+        }
+      ]
+    },
+    {
+      "id": "concept-41-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فكرة الاسترجاع النشط بالدراسة",
+          "expected": "active recall"
+        }
+      ]
+    },
+    {
+      "id": "concept-42-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does spaced practice mean",
+          "expected": "spaced practice"
+        }
+      ]
+    },
+    {
+      "id": "concept-42-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "وضحلي الممارسة المتباعدة",
+          "expected": "spaced practice"
+        }
+      ]
+    },
+    {
+      "id": "concept-43-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "How can a study schedule help",
+          "expected": "study schedule"
+        }
+      ]
+    },
+    {
+      "id": "concept-43-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فكرة جدول الدراسة",
+          "expected": "study schedule"
+        }
+      ]
+    },
+    {
+      "id": "concept-44-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Tell me about preparing for exams",
+          "expected": "exam preparation"
+        }
+      ]
+    },
+    {
+      "id": "concept-44-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "كيف أجهز للامتحان بطريقة منظمة",
+          "expected": "exam preparation"
+        }
+      ]
+    },
+    {
+      "id": "reject-0",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "What is the weather tomorrow",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-1",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "Who won the football score",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-2",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "Give me a pizza recipe",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-3",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "Which stock should I buy",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-4",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "What is a cell phone plan",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-5",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "Explain a mean person",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-6",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "zxqv unknown frobnicator",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-7",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "Where is my missing package",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-8",
+      "language": "ar",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "كيف أعالج مرض السكري",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-9",
+      "language": "ar",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "شو حالة الطقس اليوم",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-10",
+      "language": "ar",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "بدي وصفة اكل",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-11",
+      "language": "ar",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "كلام غير مفهوم زغبلطم",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "spelling-0",
+      "language": "en",
+      "kind": "spelling",
+      "turns": [
+        {
+          "text": "Please explain an algorithn briefly",
+          "expected": "algorithm"
+        }
+      ]
+    },
+    {
+      "id": "spelling-1",
+      "language": "en",
+      "kind": "spelling",
+      "turns": [
+        {
+          "text": "Describe recusrion briefly",
+          "expected": "recursion"
+        }
+      ]
+    },
+    {
+      "id": "spelling-2",
+      "language": "ar",
+      "kind": "spelling",
+      "turns": [
+        {
+          "text": "شو يعني الخوارزميه",
+          "expected": "algorithm"
+        }
+      ]
+    },
+    {
+      "id": "comparison-3",
+      "language": "en",
+      "kind": "comparison",
+      "turns": [
+        {
+          "text": "Compare mean and median for data",
+          "expected": "mean versus median"
+        }
+      ]
+    },
+    {
+      "id": "comparison-4",
+      "language": "ar",
+      "kind": "comparison",
+      "turns": [
+        {
+          "text": "شو الفرق بين المتوسط والوسيط",
+          "expected": "mean versus median"
+        }
+      ]
+    },
+    {
+      "id": "calculation-5",
+      "language": "en",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "calculate 12 + 3 * 4",
+          "expected": "calc.arithmetic",
+          "values": {
+            "result": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-6",
+      "language": "ar",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "احسب ١٢ + ٣ * ٤",
+          "expected": "calc.arithmetic",
+          "values": {
+            "result": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-7",
+      "language": "en",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "calculate mean of 2 4 9",
+          "expected": "calc.mean",
+          "values": {
+            "result": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-8",
+      "language": "ar",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "احسب الوسيط 9 2 4",
+          "expected": "calc.median",
+          "values": {
+            "result": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-9",
+      "language": "en",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "calculate percentage 25% of 80",
+          "expected": "calc.percentage",
+          "values": {
+            "result": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-10",
+      "language": "ar",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "احسب مساحة دائرة نصف القطر 3",
+          "expected": "calc.circle",
+          "values": {
+            "area": 28.274333882308138
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-11",
+      "language": "en",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "calculate rectangle area length 8 width 3",
+          "expected": "calc.rectangle",
+          "values": {
+            "area": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-12",
+      "language": "en",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "solve linear equation a=2 b=3 c=11",
+          "expected": "calc.linear",
+          "values": {
+            "x": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "validation-13",
+      "language": "en",
+      "kind": "validation",
+      "turns": [
+        {
+          "text": "calculate 2/0",
+          "expected": "system.clarification",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "context-14",
+      "language": "ar",
+      "kind": "context",
+      "turns": [
+        {
+          "text": "فهمني الخوارزمية بشكل مبسط",
+          "expected": "algorithm"
+        },
+        {
+          "text": "اعطيني مثال",
+          "expected": "algorithm",
+          "contains": "أكبر",
+          "context": true
+        },
+        {
+          "text": "بالانجليزي",
+          "expected": "algorithm",
+          "language": "en",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "context-15",
+      "language": "en",
+      "kind": "context",
+      "turns": [
+        {
+          "text": "Explain an array for a beginner",
+          "expected": "array"
+        },
+        {
+          "text": "Give me an example",
+          "expected": "array",
+          "contains": "[10,20,30]",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "decision-16",
+      "language": "en",
+      "kind": "decision",
+      "turns": [
+        {
+          "text": "help me plan my studies",
+          "expected": "flow.study"
+        },
+        {
+          "text": "exam",
+          "expected": "flow.study"
+        },
+        {
+          "text": "2",
+          "expected": "flow.study",
+          "contains": "prioritize",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "decision-17",
+      "language": "ar",
+      "kind": "decision",
+      "turns": [
+        {
+          "text": "ساعدني بخطة دراسة",
+          "expected": "flow.study"
+        },
+        {
+          "text": "برمجة",
+          "expected": "flow.study"
+        },
+        {
+          "text": "اه",
+          "expected": "flow.study",
+          "contains": "متغيرات",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "slots-18",
+      "language": "ar",
+      "kind": "slots",
+      "turns": [
+        {
+          "text": "احسب مساحة دائرة",
+          "expected": "calc.circle"
+        },
+        {
+          "text": "4",
+          "expected": "calc.circle",
+          "values": {
+            "area": 50.26548245743669
+          },
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "system-19",
+      "language": "en",
+      "kind": "system",
+      "turns": [
+        {
+          "text": "hello",
+          "expected": "system.greeting"
+        },
+        {
+          "text": "help",
+          "expected": "system.help"
+        },
+        {
+          "text": "cancel",
+          "expected": "system.reset"
+        }
+      ]
+    }
+  ]
+}
