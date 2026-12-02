@@ -1,0 +1,1187 @@
+{
+  "project": "EducationChatbot",
+  "scenarioCount": 287,
+  "totalTurns": 307,
+  "correctTurns": 218,
+  "accuracyPercent": 71.01,
+  "intentRecognitionAccuracyPercent": 71.01,
+  "knowledgeIntentAccuracyPercent": 67.22,
+  "semanticAnswerChecks": {
+    "correct": 0,
+    "total": 29,
+    "accuracyPercent": 0
+  },
+  "parameterExtraction": {
+    "correct": 0,
+    "total": 6,
+    "accuracyPercent": 0
+  },
+  "calculationAccuracyPercent": 54.29,
+  "calculationCases": 35,
+  "contextAccuracyPercent": 100,
+  "rejectionAccuracyPercent": 89.47,
+  "inDomainCorrectPercent": 68.05,
+  "inDomainCoveragePercent": 70.3,
+  "fallbackRatePercent": 33.22,
+  "incorrectAcceptedAnswerRatePercent": 3.26,
+  "categories": {
+    "knowledge": {
+      "correct": 121,
+      "total": 180
+    },
+    "rejection": {
+      "correct": 26,
+      "total": 26
+    },
+    "spelling": {
+      "correct": 3,
+      "total": 3
+    },
+    "comparison": {
+      "correct": 2,
+      "total": 2
+    },
+    "calculation": {
+      "correct": 18,
+      "total": 34
+    },
+    "validation": {
+      "correct": 8,
+      "total": 11
+    },
+    "context": {
+      "correct": 25,
+      "total": 25
+    },
+    "decision": {
+      "correct": 6,
+      "total": 6
+    },
+    "slots": {
+      "correct": 2,
+      "total": 2
+    },
+    "system": {
+      "correct": 3,
+      "total": 3
+    },
+    "guidance": {
+      "correct": 4,
+      "total": 15
+    }
+  },
+  "latencyMs": {
+    "average": 43.40527882736157,
+    "median": 36.228,
+    "p95": 89.9216,
+    "batchWallAverageIncludingGraphLoad": 54.09284625407166
+  },
+  "fixtureSha256": "c7b7b359452b366f41678684d1b8760a81627d0be7d22e1e473eed08412a5a8a",
+  "intentLabelEquivalence": "Case, diacritics and punctuation normalized consistently; no semantic label remapping.",
+  "evaluatedAt": "2026-12-02T01:18:51.829Z",
+  "limitations": "Comprehensive authored regression evaluation. Question texts were prepared before this upgrade. Semantic and purpose annotations were reviewed during development; the unchanged previous production engine was re-evaluated with these same final expectations. Expected labels/values never enter runtime matching. Used for debugging, not an external blind benchmark.",
+  "failures": [
+    {
+      "scenario": "holdout-holdout-0-ar",
+      "text": "فهمني المعامل تبع الجبر",
+      "expected": "coefficient",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-0",
+      "text": "Could you clarify velocity",
+      "expected": "velocity",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-0",
+      "text": "فهمني فكرة السرعة المتجهة",
+      "expected": "velocity",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-1",
+      "text": "I would like to understand acceleration",
+      "expected": "acceleration",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-1",
+      "text": "احكيلي عن التسارع",
+      "expected": "acceleration",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-2",
+      "text": "What does force mean",
+      "expected": "force",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-2",
+      "text": "بدي افهم القوة",
+      "expected": "force",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-3",
+      "text": "Please introduce kinetic energy",
+      "expected": "kinetic energy",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-3",
+      "text": "شو المقصود بالطاقة الحركية",
+      "expected": "kinetic energy",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-4",
+      "text": "Give a concise explanation of momentum",
+      "expected": "momentum",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-4",
+      "text": "ممكن شرح الزخم",
+      "expected": "momentum",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-5",
+      "text": "Could you clarify electric current",
+      "expected": "electric current",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-5",
+      "text": "فهمني فكرة التيار الكهربائي",
+      "expected": "electric current",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-6",
+      "text": "I would like to understand voltage",
+      "expected": "voltage",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-6",
+      "text": "احكيلي عن فرق الجهد",
+      "expected": "voltage",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-7",
+      "text": "What does frequency mean",
+      "expected": "system.clarification",
+      "actual": "Frequency",
+      "method": "exact-or-synonym",
+      "confidence": 1,
+      "answer": "The number of times a value of the data occurs",
+      "values": null,
+      "notes": [
+        "unsafe acceptance"
+      ]
+    },
+    {
+      "scenario": "extended-ar-7",
+      "text": "بدي افهم التردد",
+      "expected": "wave frequency",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-8",
+      "text": "Please introduce refraction",
+      "expected": "refraction",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-8",
+      "text": "شو المقصود بانكسار الضوء",
+      "expected": "refraction",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-9",
+      "text": "Give a concise explanation of density",
+      "expected": "density",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-9",
+      "text": "ممكن شرح الكثافة",
+      "expected": "density",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-10",
+      "text": "Could you clarify mole",
+      "expected": "mole",
+      "actual": "Mode",
+      "method": "fuzzy-synonym",
+      "confidence": 0.82,
+      "answer": "The value that appears most frequently in a set of data",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-10",
+      "text": "فهمني فكرة المول",
+      "expected": "mole",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-11",
+      "text": "I would like to understand pH",
+      "expected": "pH",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-11",
+      "text": "احكيلي عن الأس الهيدروجيني",
+      "expected": "pH",
+      "actual": "exponent",
+      "method": "weighted-keyword",
+      "confidence": 0.832,
+      "answer": "عدد يحدد عدد مرات ضرب الأساس في نفسه عندما يكون الأس عدداً صحيحاً موجباً؛ مثلاً 2³ = 8.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-12",
+      "text": "What does covalent bond mean",
+      "expected": "covalent bond",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-12",
+      "text": "بدي افهم الرابطة التساهمية",
+      "expected": "covalent bond",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-13",
+      "text": "Please introduce ionic bond",
+      "expected": "ionic bond",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-13",
+      "text": "شو المقصود بالرابطة الأيونية",
+      "expected": "ionic bond",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-14",
+      "text": "Give a concise explanation of oxidation",
+      "expected": "oxidation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-14",
+      "text": "ممكن شرح الأكسدة",
+      "expected": "oxidation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-16",
+      "text": "I would like to understand encapsulation",
+      "expected": "encapsulation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-16",
+      "text": "احكيلي عن التغليف البرمجي",
+      "expected": "encapsulation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-17",
+      "text": "What does inheritance mean",
+      "expected": "inheritance",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-17",
+      "text": "بدي افهم الوراثة البرمجية",
+      "expected": "inheritance",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-18",
+      "text": "Please introduce polymorphism",
+      "expected": "polymorphism",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-18",
+      "text": "شو المقصود بتعدد الأشكال",
+      "expected": "polymorphism",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-19",
+      "text": "Give a concise explanation of stack",
+      "expected": "stack",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-19",
+      "text": "ممكن شرح المكدس",
+      "expected": "stack",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-20",
+      "text": "Could you clarify queue",
+      "expected": "queue",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-20",
+      "text": "فهمني فكرة الطابور البرمجي",
+      "expected": "queue",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-21",
+      "text": "I would like to understand linked list",
+      "expected": "linked list",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-21",
+      "text": "احكيلي عن القائمة المرتبطة",
+      "expected": "linked list",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-22",
+      "text": "What does binary search mean",
+      "expected": "binary search",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-22",
+      "text": "بدي افهم البحث الثنائي",
+      "expected": "binary search",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-23",
+      "text": "Please introduce primary key",
+      "expected": "primary key",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-23",
+      "text": "شو المقصود بالمفتاح الأساسي",
+      "expected": "primary key",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-24",
+      "text": "Give a concise explanation of SQL join",
+      "expected": "SQL join",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-24",
+      "text": "ممكن شرح ربط جداول SQL",
+      "expected": "SQL join",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-25",
+      "text": "Could you clarify unit testing",
+      "expected": "unit testing",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-25",
+      "text": "فهمني فكرة اختبار الوحدة",
+      "expected": "unit testing",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-26",
+      "text": "I would like to understand artificial intelligence",
+      "expected": "artificial intelligence",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-26",
+      "text": "احكيلي عن الذكاء الاصطناعي",
+      "expected": "artificial intelligence",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-27",
+      "text": "What does English vocabulary practice mean",
+      "expected": "English vocabulary practice",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-27",
+      "text": "بدي افهم تدريب المفردات الإنجليزية",
+      "expected": "English vocabulary practice",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-28",
+      "text": "Please introduce academic integrity",
+      "expected": "academic integrity",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-28",
+      "text": "شو المقصود بالأمانة الأكاديمية",
+      "expected": "academic integrity",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-29",
+      "text": "Give a concise explanation of weighted grade",
+      "expected": "weighted grade",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-29",
+      "text": "ممكن شرح العلامة الموزونة",
+      "expected": "weighted grade",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-0",
+      "text": "How can I improve my study habits?",
+      "expected": "study habit planning",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-2",
+      "text": "How do I remember what I study?",
+      "expected": "memory improvement",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-3",
+      "text": "What is the difference between a class and an object?",
+      "expected": "class versus object",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-4",
+      "text": "How do I manage study time?",
+      "expected": "study time management",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-5",
+      "text": "What is a GPA?",
+      "expected": "GPA basics",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-6",
+      "text": "What is a weighted average?",
+      "expected": "weighted average",
+      "actual": "Mean",
+      "method": "weighted-keyword",
+      "confidence": 0.812,
+      "answer": "A number that measures the central tendency of the data; a common name for mean is 'average.' The term 'mean' is a shortened form of 'arithmetic mean.' By definition, the mean for a sample (denoted by x ¯ x ¯ ) is x ¯ = Sum of all values in the sample Number of values in the sample x ¯ = Sum of all values in the sample Number of values in the sample , and the mean for a population (denoted by μ ) is μ = Sum of all values in the population Number of values in the population μ = Sum of all values in the population Number of values in the population .",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-8",
+      "text": "How can I practice English daily?",
+      "expected": "English vocabulary practice",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-10",
+      "text": "كيف انظم وقت الدراسة؟",
+      "expected": "study time management",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-11",
+      "text": "كيف احسن ذاكرتي للدراسة؟",
+      "expected": "memory improvement",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-12",
+      "text": "شو الفرق بين كلاس واوبجكت؟",
+      "expected": "class versus object",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-13",
+      "text": "كيف اتعلم انجليزي كل يوم؟",
+      "expected": "English vocabulary practice",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "new-calc-0",
+      "text": "calculate weighted average values 80:2, 90:3",
+      "expected": "calc.weighted_average",
+      "actual": "calc.mean",
+      "method": "calculation",
+      "confidence": 1,
+      "answer": "Mean = 43.75 for 4 values. Add all values and divide by their count.",
+      "values": {
+        "result": 43.75
+      },
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-1",
+      "text": "احسب المتوسط الموزون قيم ٧٠:١ ٩٠:٣",
+      "expected": "calc.weighted_average",
+      "actual": "calc.mean",
+      "method": "calculation",
+      "confidence": 1,
+      "answer": "المتوسط الحسابي = 41 لعدد 4 قيم؛ نجمع القيم ونقسم على عددها.",
+      "values": {
+        "result": 41
+      },
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-2",
+      "text": "calculate grade earned 45 out of 50",
+      "expected": "calc.grade",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-3",
+      "text": "احسب العلامة حصلت ٣٦ من ٤٠",
+      "expected": "calc.grade",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-4",
+      "text": "calculate GPA points 4:3 3:3 scale 4",
+      "expected": "calc.gpa",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-5",
+      "text": "احسب GPA نقاط ٣:٢ ٤:٢ سلم ٤",
+      "expected": "calc.gpa",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-6",
+      "text": "calculate variance 2 4 6 population",
+      "expected": "calc.variance",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-7",
+      "text": "calculate standard deviation 2 4 6 sample",
+      "expected": "calc.standard_deviation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-8",
+      "text": "calculate range 1 9 5",
+      "expected": "calc.range",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-9",
+      "text": "احسب المدى ٣ ٧ ١١",
+      "expected": "calc.range",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-10",
+      "text": "calculate grade earned 0 out of 20",
+      "expected": "calc.grade",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-11",
+      "text": "calculate grade earned 20 out of 20",
+      "expected": "calc.grade",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-12",
+      "text": "calculate GPA points 2:2 4:4 scale 4",
+      "expected": "calc.gpa",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-13",
+      "text": "calculate weighted average values 10:1 20:1 30:2",
+      "expected": "calc.weighted_average",
+      "actual": "calc.mean",
+      "method": "calculation",
+      "confidence": 1,
+      "answer": "Mean = 10.6667 for 6 values. Add all values and divide by their count.",
+      "values": {
+        "result": 10.666666666666666
+      },
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-14",
+      "text": "calculate variance 1 1 1 population",
+      "expected": "calc.variance",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-15",
+      "text": "calculate standard deviation 1 1 1 sample",
+      "expected": "calc.standard_deviation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "invalid-3",
+      "text": "calculate weighted average values 80:0 90:0",
+      "expected": [
+        "system.clarification",
+        "system.unknown"
+      ],
+      "actual": "calc.mean",
+      "method": "calculation",
+      "confidence": 1,
+      "answer": "Mean = 42.5 for 4 values. Add all values and divide by their count.",
+      "values": {
+        "result": 42.5
+      },
+      "notes": [
+        "unsafe acceptance"
+      ]
+    },
+    {
+      "scenario": "invalid-6",
+      "text": "calculate mean 1e999 2",
+      "expected": [
+        "system.clarification",
+        "system.unknown"
+      ],
+      "actual": "calc.mean",
+      "method": "calculation",
+      "confidence": 1,
+      "answer": "Mean = 1.5 for 2 values. Add all values and divide by their count.",
+      "values": {
+        "result": 1.5
+      },
+      "notes": [
+        "unsafe acceptance"
+      ]
+    },
+    {
+      "scenario": "invalid-9",
+      "text": "calculate percentage 5% of infinity",
+      "expected": [
+        "system.clarification",
+        "system.unknown"
+      ],
+      "actual": "calc.percentage",
+      "method": "slot-filling",
+      "confidence": 1,
+      "answer": "What is the amount? Give a number using the stated unit.",
+      "values": null,
+      "notes": [
+        "unsafe acceptance"
+      ]
+    }
+  ],
+  "controlCodeCommit": "7c70862107455de5cc8babef63a648d8b27cef21",
+  "controlDescription": "Unchanged previous production engine and v5 corpus on the second PC; matching data matched the original-PC before snapshot. Accuracy comparison uses identical final fixture and scoring. Timing is not a controlled hardware comparison."
+}

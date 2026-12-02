@@ -1,0 +1,9 @@
+{
+  "sampleCount": 18,
+  "averageMs": 646.2239888888888,
+  "medianMs": 611.9982999999993,
+  "p95Ms": 1301.7754000000004,
+  "scope": "Sequential public /api/chat HTTP requests including SQL graph loading, matching, context and history persistence; local test runner. First request included.",
+  "measuredAt": "2026-12-02T01:49:05.400Z",
+  "allRequestsSucceeded": true
+}

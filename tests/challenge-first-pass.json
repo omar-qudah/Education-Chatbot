@@ -1,0 +1,799 @@
+{
+  "description": "Additional authored challenge set, prepared after the comprehensive fixes and frozen before its first run. No fixture text is imported into the knowledge base. Numeric oracles use direct arithmetic or iterative balance simulation. If this set is used for fixes, it must be reported as regression rather than blind evaluation.",
+  "scenarios": [
+    {
+      "id": "concept-0-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain velocity compared with speed",
+          "expected": "velocity"
+        }
+      ]
+    },
+    {
+      "id": "concept-0-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "اشرح السرعة المتجهة",
+          "expected": "velocity"
+        }
+      ]
+    },
+    {
+      "id": "concept-1-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Can you clarify a covalent bond",
+          "expected": "covalent bond"
+        }
+      ]
+    },
+    {
+      "id": "concept-1-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو قصة الرابطة التساهمية",
+          "expected": "covalent bond"
+        }
+      ]
+    },
+    {
+      "id": "concept-2-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain the stack data structure",
+          "expected": "stack"
+        }
+      ]
+    },
+    {
+      "id": "concept-2-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو هو المكدس بالبرمجة",
+          "expected": "stack"
+        }
+      ]
+    },
+    {
+      "id": "concept-3-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does a SQL join work",
+          "expected": "SQL join"
+        }
+      ]
+    },
+    {
+      "id": "concept-3-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "فهمني ربط جداول SQL",
+          "expected": "SQL join"
+        }
+      ]
+    },
+    {
+      "id": "concept-4-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is encapsulation in OOP",
+          "expected": "encapsulation"
+        }
+      ]
+    },
+    {
+      "id": "concept-4-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "فهمني التغليف البرمجي",
+          "expected": "encapsulation"
+        }
+      ]
+    },
+    {
+      "id": "concept-5-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain an average with weights",
+          "expected": "weighted average"
+        }
+      ]
+    },
+    {
+      "id": "concept-5-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "وضح المتوسط الموزون",
+          "expected": "weighted average"
+        }
+      ]
+    },
+    {
+      "id": "concept-6-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I retain what I learn",
+          "expected": "memory improvement"
+        }
+      ]
+    },
+    {
+      "id": "concept-6-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف اقوي ذاكرتي للدراسة",
+          "expected": "memory improvement"
+        }
+      ]
+    },
+    {
+      "id": "domain-14",
+      "kind": "rejection",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is a company stock",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "domain-15",
+      "kind": "rejection",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو سعر سهم اليوم",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "weighted-0",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate weighted average values 63:1 91:5",
+          "expected": "calc.weighted_average",
+          "values": {
+            "result": 86.33333333333333
+          },
+          "parameters": {
+            "weight": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "weighted-1",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate weighted average values 67:2 88:4",
+          "expected": "calc.weighted_average",
+          "values": {
+            "result": 81
+          },
+          "parameters": {
+            "weight": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "weighted-2",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate weighted average values 71:3 85:3",
+          "expected": "calc.weighted_average",
+          "values": {
+            "result": 78
+          },
+          "parameters": {
+            "weight": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "weighted-3",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate weighted average values 75:4 82:2",
+          "expected": "calc.weighted_average",
+          "values": {
+            "result": 77.33333333333333
+          },
+          "parameters": {
+            "weight": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpa-0",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA points 2:2 4:3 scale 4",
+          "expected": "calc.gpa",
+          "values": {
+            "gpa": 3.2
+          },
+          "parameters": {
+            "credits": 5,
+            "scale": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpa-1",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA points 2.5:3 4:3 scale 4",
+          "expected": "calc.gpa",
+          "values": {
+            "gpa": 3.25
+          },
+          "parameters": {
+            "credits": 6,
+            "scale": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpa-2",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA points 3:4 4:3 scale 4",
+          "expected": "calc.gpa",
+          "values": {
+            "gpa": 3.4285714285714284
+          },
+          "parameters": {
+            "credits": 7,
+            "scale": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpa-3",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA points 3.5:5 4:3 scale 4",
+          "expected": "calc.gpa",
+          "values": {
+            "gpa": 3.6875
+          },
+          "parameters": {
+            "credits": 8,
+            "scale": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "letter-gpa",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA grades A:3 B:3 scale 4",
+          "expected": "calc.gpa",
+          "values": {
+            "gpa": 3.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "five-scale",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA grades A:2 B:2 scale 5",
+          "expected": "calc.gpa",
+          "values": {
+            "gpa": 4.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "variance-0",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate variance 3 7 10 12 sample",
+          "expected": "calc.variance",
+          "values": {
+            "variance": 15.333333333333334
+          }
+        }
+      ]
+    },
+    {
+      "id": "deviation-0",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate standard deviation 3 7 10 12 sample",
+          "expected": "calc.standard_deviation",
+          "values": {
+            "deviation": 3.9157800414902435
+          }
+        }
+      ]
+    },
+    {
+      "id": "variance-1",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate variance 4 7 10 12 sample",
+          "expected": "calc.variance",
+          "values": {
+            "variance": 12.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "deviation-1",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate standard deviation 4 7 10 12 sample",
+          "expected": "calc.standard_deviation",
+          "values": {
+            "deviation": 3.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "variance-2",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate variance 5 7 10 12 sample",
+          "expected": "calc.variance",
+          "values": {
+            "variance": 9.666666666666666
+          }
+        }
+      ]
+    },
+    {
+      "id": "deviation-2",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate standard deviation 5 7 10 12 sample",
+          "expected": "calc.standard_deviation",
+          "values": {
+            "deviation": 3.1091263510296048
+          }
+        }
+      ]
+    },
+    {
+      "id": "variance-3",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate variance 6 7 10 12 sample",
+          "expected": "calc.variance",
+          "values": {
+            "variance": 7.583333333333333
+          }
+        }
+      ]
+    },
+    {
+      "id": "deviation-3",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate standard deviation 6 7 10 12 sample",
+          "expected": "calc.standard_deviation",
+          "values": {
+            "deviation": 2.753785273643051
+          }
+        }
+      ]
+    },
+    {
+      "id": "word-arithmetic",
+      "kind": "calculation",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "احسب ١٢.٥ * ٤",
+          "expected": "calc.arithmetic",
+          "values": {
+            "result": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "negative-arithmetic",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate -2^2",
+          "expected": "calc.arithmetic",
+          "values": {
+            "result": -4
+          }
+        }
+      ]
+    },
+    {
+      "id": "grade-natural",
+      "kind": "calculation",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "احسب العلامة حصلت ١٧ من ٢٠",
+          "expected": "calc.grade",
+          "values": {
+            "percentage": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "invalid-0",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA grades A:3 Z:3 scale 4",
+          "expected": [
+            "system.clarification",
+            "system.unknown"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "invalid-1",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate weighted average values 80:2 90:3x",
+          "expected": [
+            "system.clarification",
+            "system.unknown"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "invalid-2",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate variance 1.2.3 4 5 sample",
+          "expected": [
+            "system.clarification",
+            "system.unknown"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "invalid-3",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA points 4:0 scale 4",
+          "expected": [
+            "system.clarification",
+            "system.unknown"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "invalid-4",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA points 4:3 scale 6",
+          "expected": [
+            "system.clarification",
+            "system.unknown"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "invalid-5",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate 10 ^ 1000",
+          "expected": [
+            "system.clarification",
+            "system.unknown"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-0",
+      "kind": "context",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA",
+          "expected": "calc.gpa"
+        },
+        {
+          "text": "Please explain algorithm",
+          "expected": "algorithm"
+        },
+        {
+          "text": "How does it work?",
+          "expected": "algorithm",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-1",
+      "kind": "context",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "calculate GPA",
+          "expected": "calc.gpa"
+        },
+        {
+          "text": "ما هي الخوارزمية؟",
+          "expected": "algorithm"
+        },
+        {
+          "text": "كيف بشتغل",
+          "expected": "algorithm",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-2",
+      "kind": "context",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA",
+          "expected": "calc.gpa"
+        },
+        {
+          "text": "Please explain algorithm",
+          "expected": "algorithm"
+        },
+        {
+          "text": "How does it work?",
+          "expected": "algorithm",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-3",
+      "kind": "context",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "calculate GPA",
+          "expected": "calc.gpa"
+        },
+        {
+          "text": "ما هي الخوارزمية؟",
+          "expected": "algorithm"
+        },
+        {
+          "text": "كيف بشتغل",
+          "expected": "algorithm",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-4",
+      "kind": "context",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA",
+          "expected": "calc.gpa"
+        },
+        {
+          "text": "Please explain algorithm",
+          "expected": "algorithm"
+        },
+        {
+          "text": "How does it work?",
+          "expected": "algorithm",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-5",
+      "kind": "context",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "calculate GPA",
+          "expected": "calc.gpa"
+        },
+        {
+          "text": "ما هي الخوارزمية؟",
+          "expected": "algorithm"
+        },
+        {
+          "text": "كيف بشتغل",
+          "expected": "algorithm",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-6",
+      "kind": "context",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate GPA",
+          "expected": "calc.gpa"
+        },
+        {
+          "text": "Please explain algorithm",
+          "expected": "algorithm"
+        },
+        {
+          "text": "How does it work?",
+          "expected": "algorithm",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-7",
+      "kind": "context",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "calculate GPA",
+          "expected": "calc.gpa"
+        },
+        {
+          "text": "ما هي الخوارزمية؟",
+          "expected": "algorithm"
+        },
+        {
+          "text": "كيف بشتغل",
+          "expected": "algorithm",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "multiple-0",
+      "kind": "rejection",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain algorithm and also recursion",
+          "expected": "system.multiple_intents",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "multiple-1",
+      "kind": "rejection",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain HTML; explain SQL",
+          "expected": "system.multiple_intents",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "multiple-2",
+      "kind": "rejection",
+      "language": "en",
+      "turns": [
+        {
+          "text": "اشرح الخوارزمية وكمان الاستدعاء الذاتي",
+          "expected": "system.multiple_intents",
+          "reject": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "project": "EducationChatbot",
+  "scenarioCount": 54,
+  "totalTurns": 70,
+  "correctTurns": 66,
+  "accuracyPercent": 94.29,
+  "intentRecognitionAccuracyPercent": 94.29,
+  "knowledgeIntentAccuracyPercent": 78.57,
+  "semanticAnswerChecks": {
+    "correct": 0,
+    "total": 0,
+    "accuracyPercent": null
+  },
+  "parameterExtraction": {
+    "correct": 8,
+    "total": 8,
+    "accuracyPercent": 100
+  },
+  "calculationAccuracyPercent": 100,
+  "calculationCases": 21,
+  "contextAccuracyPercent": 100,
+  "rejectionAccuracyPercent": 90.91,
+  "inDomainCorrectPercent": 94.92,
+  "inDomainCoveragePercent": 98.31,
+  "fallbackRatePercent": 17.14,
+  "incorrectAcceptedAnswerRatePercent": 2.86,
+  "categories": {
+    "knowledge": {
+      "correct": 11,
+      "total": 14
+    },
+    "rejection": {
+      "correct": 4,
+      "total": 5
+    },
+    "calculation": {
+      "correct": 21,
+      "total": 21
+    },
+    "validation": {
+      "correct": 6,
+      "total": 6
+    },
+    "context": {
+      "correct": 24,
+      "total": 24
+    }
+  },
+  "latencyMs": {
+    "average": 148.45552571428573,
+    "median": 41.3432,
+    "p95": 482.4939,
+    "batchWallAverageIncludingGraphLoad": 183.5679942857143
+  },
+  "fixtureSha256": "697f7778e77cdf14e0d549d1d64cca8a179050890e680b573ad7d636b95fe91f",
+  "intentLabelEquivalence": "Case, diacritics and punctuation normalized consistently; no semantic label remapping.",
+  "evaluatedAt": "2026-12-02T00:27:09.325Z",
+  "limitations": "Additional authored challenge set, prepared after the comprehensive fixes and frozen before its first run. No fixture text is imported into the knowledge base. Numeric oracles use direct arithmetic or iterative balance simulation. If this set is used for fixes, it must be reported as regression rather than blind evaluation.",
+  "failures": [
+    {
+      "scenario": "concept-0-en",
+      "text": "Explain velocity compared with speed",
+      "expected": "velocity",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "concept-2-en",
+      "text": "Explain the stack data structure",
+      "expected": "stack",
+      "actual": "data structure",
+      "method": "weighted-keyword/explanation",
+      "confidence": 0.884,
+      "answer": "A way to organize data so operations such as access, insertion or search can be performed effectively. Arrays and trees are examples.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "concept-4-en",
+      "text": "What is encapsulation in OOP",
+      "expected": "encapsulation",
+      "actual": "object oriented programming",
+      "method": "weighted-keyword",
+      "confidence": 0.916,
+      "answer": "A programming approach that organizes programs around objects combining state and behavior. Common ideas include encapsulation and inheritance.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "multiple-1",
+      "text": "Explain HTML; explain SQL",
+      "expected": "system.multiple_intents",
+      "actual": "system.clarification",
+      "method": "ambiguous",
+      "confidence": 0,
+      "answer": "Several topics fit part of your question. Please choose the intended topic or add a distinguishing detail.",
+      "values": null,
+      "notes": []
+    }
+  ]
+}

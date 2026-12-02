@@ -55,3 +55,12 @@ Sources were retrieved and verified on 2026-12-01. Rates, prices and regulatory 
 - [MDN Web Docs · data structure](https://developer.mozilla.org/en-US/docs/Glossary/Data_structure) — CC BY-SA 2.5 · original summary and Arabic adaptation
 - [Cornell University Learning Strategies Center · Studying for and taking exams](https://lsc.cornell.edu/how-to-study/studying-for-and-taking-exams/) — Original paraphrased guidance; source linked
 - [OpenStax · Free textbooks by subject](https://openstax.org/subjects) — Original factual summary
+
+## Comprehensive upgrade additions
+
+- [OpenStax textbooks](https://openstax.org/subjects): mathematics/statistics/biology retained; selected physics/chemistry/computer-science definitions and study guidance added. CC BY-NC-SA 4.0 where stated, with original attribution and marked Arabic adaptations.
+- [SciQ / AllenAI](https://huggingface.co/datasets/allenai/sciq): 14 selected science exercises with reviewed explanations and Arabic versions; CC BY-NC 3.0. Distractors and questionable/unrelated examples were excluded; introductory seed/nucleus generalizations were qualified.
+- [MDN](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license): CC BY-SA 2.5 or later, Mozilla contributors credited.
+- [UW Registrar GPA reference](https://www.washington.edu/students/gencat/front/Grading_Sys.html), [Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices), [British Council grammar](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-continuous): linked primary references for original concise summaries; their articles are not redistributed.
+
+The checked-in corpus is a collection of separately attributed materials, not a blanket MIT dataset. Original concise summaries do not relicense linked articles. Source-specific noncommercial/share-alike conditions remain applicable. Rejected candidates and full scraped HTML/CSV files are not redistributed. See Data/comprehensive-provenance.json for exact source URLs and review decisions.
