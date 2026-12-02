@@ -1,5 +1,5 @@
 {
-  "verifiedAt": "2026-12-02T08:25:13.186Z",
+  "verifiedAt": "2026-12-02T08:42:19.693Z",
   "metrics": {
     "runtimeCanonicalIntents": 472,
     "intents": 475,
@@ -217,6 +217,10 @@
   "unstoredWrapperRetrieval": {
     "correct": 20,
     "total": 20
+  },
+  "literalCaseIntegrity": {
+    "correct": 1,
+    "total": 1
   },
   "failures": [],
   "scope": "Import/retrieval integrity check derived from source records, not an independent answer-accuracy benchmark. Wrappers are absent from seed questions; they test wording tolerance without expected labels being sent to the engine."
