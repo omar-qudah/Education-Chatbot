@@ -1,0 +1,91 @@
+{
+  "verifiedAt": "2026-12-02T09:02:28.739Z",
+  "version": "purpose-v7-2026-12-02",
+  "target": "Second Windows PC, independent local SQL Server Express 2025",
+  "projectFolder": "D:\\Chatbots\\EducationChatbot",
+  "port": 5101,
+  "codeRevisionTested": "c43943719f7ab46705f6c11b771151ff3ef8bc39",
+  "ruleBasedOnly": true,
+  "build": {
+    "warnings": 0,
+    "errors": 0
+  },
+  "semanticEvaluation": {
+    "purpose-diagnostic": {
+      "correct": 50,
+      "total": 50,
+      "accuracyPercent": 100,
+      "fixtureSha256": "9b9bc374fb8d1b296b387f2c1aec3431e3f76abdc6ca2a20b79f82a0e66d787f"
+    },
+    "user-reported": {
+      "correct": 20,
+      "total": 20,
+      "accuracyPercent": 100,
+      "fixtureSha256": "9340655eeabd9b615dfceb9203aa5350463419fac6c06ba4b9aec0ca5b1a1dae"
+    },
+    "purpose-transfer": {
+      "correct": 52,
+      "total": 52,
+      "accuracyPercent": 100,
+      "fixtureSha256": "cb9f133b98eb65474430b43a0affce8e4172ad6b75372ed02e2fc5168be75a35"
+    }
+  },
+  "legacyLabelCompatibility": {
+    "correct": 302,
+    "total": 307,
+    "accuracyPercent": 98.37,
+    "calculationAccuracyPercent": 100,
+    "calculationCases": 35
+  },
+  "nativeImportIntegrity": {
+    "correct": 40,
+    "total": 40
+  },
+  "unstoredWrapperRetrieval": {
+    "correct": 20,
+    "total": 20
+  },
+  "literalCaseIntegrity": {
+    "correct": 1,
+    "total": 1
+  },
+  "publicApiSmokeChecks": 25,
+  "categoryFilteringVerified": true,
+  "conversationStateSurvivedAppRestart": true,
+  "idempotentImportVerified": true,
+  "sqlServiceStartType": "Automatic",
+  "windowsRebootPerformed": false,
+  "independentLocalSqlVerified": true,
+  "databaseFilesOnD": true,
+  "runsAfterSshForwardingClosed": true,
+  "dataPreservation": {
+    "status": "PASS",
+    "originalRemoteRowsPreserved": 7857,
+    "allSourceDataPresentOnRemote": {
+      "Questions": 6326,
+      "AlternativeQuestions": 4775,
+      "UnansweredQuestions": 0,
+      "ChatHistory": 4,
+      "ChatSessions": 2,
+      "Responses": 6326,
+      "DataSources": 128,
+      "Keywords": 859,
+      "Categories": 13,
+      "Intents": 475
+    },
+    "remoteQuestionCount": 6326
+  },
+  "managedKnowledgeParity": {
+    "status": "PASS",
+    "allManagedKnowledgeMatchesSourceByNaturalKey": {
+      "KnowledgeTopics": 54,
+      "TopicAnswers": 424,
+      "DatasetRecords": 5561,
+      "RuleDefinitions": 280,
+      "PhraseSynonyms": 346
+    },
+    "currentImportVersionCount": 1
+  },
+  "credentialsIncluded": false,
+  "notes": "Original source and target records were retained. All source knowledge, references and pre-existing source history found on target; target-specific histories retained. New topics/purpose facts/native provenance/rules/synonyms matched by natural key. SQL IDs and installation audit logs can differ. One valid unreferenced Python source metadata row was copied additively. Authored semantic rubrics are not external human evaluation; final transfer is regression, and preserved first-pass results remain in the report."
+}

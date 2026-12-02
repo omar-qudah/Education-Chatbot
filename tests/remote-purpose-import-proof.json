@@ -1,0 +1,71 @@
+{
+  "verifiedAt": "2026-12-02T08:47:24.759Z",
+  "metrics": {
+    "runtimeCanonicalIntents": 472,
+    "intents": 475,
+    "bilingualIntents": 294,
+    "expressions": [
+      {
+        "language": "en",
+        "questions": 6029,
+        "unique": 8238
+      },
+      {
+        "language": "ar",
+        "questions": 297,
+        "unique": 2860
+      }
+    ],
+    "rules": 280,
+    "synonyms": 346,
+    "imports": [
+      {
+        "version": "advanced-v5-2026-12-02",
+        "appliedAt": "2026-12-02T00:21:31.1871679",
+        "addedQuestions": 156,
+        "addedAlternatives": 2260
+      },
+      {
+        "version": "comprehensive-v9-2026-12-02",
+        "appliedAt": "2026-12-02T02:52:57.9490189",
+        "addedQuestions": 197,
+        "addedAlternatives": 1209
+      },
+      {
+        "version": "purpose-v7-2026-12-02",
+        "appliedAt": "2026-12-02T09:36:21.3303661",
+        "addedQuestions": 5556,
+        "addedAlternatives": 0
+      }
+    ]
+  },
+  "audit": {
+    "datasets": [
+      {
+        "key": "purpose-v7-2026-12-02/ScienceQA",
+        "json": "{\"dataset\":\"ScienceQA\",\"source\":{\"dataset\":\"ScienceQA\",\"url\":\"https://github.com/lupantech/ScienceQA\",\"license\":\"CC BY-NC-SA 4.0\",\"originalRecords\":21208,\"accepted\":1720,\"rejected\":{\"requires_image\":6218,\"reserved_other_split\":8482,\"scope_select_english_learning\":3401,\"context_length_duplicate_or_missing_explanation\":1387},\"rejectedTotal\":19488,\"quality\":\"Text-only training split, English-learning exercises with supplied context/options and original worked explanations. All images excluded. Validation/test never imported.\"},\"insertedQuestions\":1720,\"linkedExistingQuestions\":0,\"records\":1720,\"importedAt\":\"2026-12-02T09:36:21.3300039Z\"}"
+      },
+      {
+        "key": "purpose-v7-2026-12-02/SciQ",
+        "json": "{\"dataset\":\"SciQ\",\"source\":{\"dataset\":\"SciQ\",\"license\":\"CC BY-NC 3.0\",\"url\":\"https://huggingface.co/datasets/allenai/sciq\",\"originalRecords\":{\"train\":11679,\"validation\":1000,\"test\":1000,\"total\":13679},\"processedSplit\":\"train\",\"processedRecords\":11679,\"accepted\":3841,\"rejected\":{\"missing_visual_or_external_context\":4252,\"missing_or_short_support\":2465,\"broken_formula_or_incomplete_support\":487,\"length\":13,\"answer_not_explicitly_supported\":416,\"ambiguous_or_markup\":152,\"overgeneralization_or_safety\":41,\"duplicate_question\":12},\"rejectedTotal\":7838,\"validationTestImported\":false,\"quality\":\"Automated support/length/context/scope filters plus stratified manual spot review; not a claim of record-by-record expert validation. Answers preserve original evidence. No distractors imported.\"},\"insertedQuestions\":3836,\"linkedExistingQuestions\":5,\"records\":3841,\"importedAt\":\"2026-12-02T09:36:20.5631753Z\"}"
+      }
+    ],
+    "externalRecords": 5561,
+    "topics": 54,
+    "purposeAnswers": 424
+  },
+  "nativeImportIntegrity": {
+    "correct": 40,
+    "total": 40
+  },
+  "unstoredWrapperRetrieval": {
+    "correct": 20,
+    "total": 20
+  },
+  "literalCaseIntegrity": {
+    "correct": 1,
+    "total": 1
+  },
+  "failures": [],
+  "scope": "Import/retrieval integrity check derived from source records, not an independent answer-accuracy benchmark. Wrappers are absent from seed questions; they test wording tolerance without expected labels being sent to the engine."
+}
