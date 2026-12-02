@@ -1,0 +1,459 @@
+{
+  "version": "purpose-v7-2026-12-02",
+  "artifactSha256": "6ecfbc458859871c45b0e549fe999f6da5a26d5cfaea2a19b4488da6e90f07d9",
+  "datasets": [
+    {
+      "dataset": "SciQ",
+      "license": "CC BY-NC 3.0",
+      "url": "https://huggingface.co/datasets/allenai/sciq",
+      "originalRecords": {
+        "train": 11679,
+        "validation": 1000,
+        "test": 1000,
+        "total": 13679
+      },
+      "processedSplit": "train",
+      "processedRecords": 11679,
+      "accepted": 3841,
+      "rejected": {
+        "missing_visual_or_external_context": 4252,
+        "missing_or_short_support": 2465,
+        "broken_formula_or_incomplete_support": 487,
+        "length": 13,
+        "answer_not_explicitly_supported": 416,
+        "ambiguous_or_markup": 152,
+        "overgeneralization_or_safety": 41,
+        "duplicate_question": 12
+      },
+      "rejectedTotal": 7838,
+      "validationTestImported": false,
+      "quality": "Automated support/length/context/scope filters plus stratified manual spot review; not a claim of record-by-record expert validation. Answers preserve original evidence. No distractors imported."
+    },
+    {
+      "dataset": "ScienceQA",
+      "url": "https://github.com/lupantech/ScienceQA",
+      "license": "CC BY-NC-SA 4.0",
+      "originalRecords": 21208,
+      "accepted": 1720,
+      "rejected": {
+        "requires_image": 6218,
+        "reserved_other_split": 8482,
+        "scope_select_english_learning": 3401,
+        "context_length_duplicate_or_missing_explanation": 1387
+      },
+      "rejectedTotal": 19488,
+      "quality": "Text-only training split, English-learning exercises with supplied context/options and original worked explanations. All images excluded. Validation/test never imported."
+    }
+  ],
+  "downloads": [
+    {
+      "file": "sciq-card.txt",
+      "url": "https://huggingface.co/datasets/allenai/sciq/raw/main/README.md",
+      "bytes": 7016,
+      "sha256": "f16f71b220a0e205672f6f0c8afb40e37f7a158541f759593745fe52162f8ad8",
+      "downloadedAt": "2026-12-02T06:53:04.169Z"
+    },
+    {
+      "file": "scienceqa-license.txt",
+      "url": "https://raw.githubusercontent.com/lupantech/ScienceQA/main/LICENSE-DATA",
+      "bytes": 19071,
+      "sha256": "fae845447443179ecda7a2cdaf6f305e92fe8fc1b7e0c5a8f39a2e4d5de9bfce",
+      "downloadedAt": "2026-12-02T06:53:04.241Z"
+    },
+    {
+      "file": "cfpb-license.html",
+      "url": "https://www.consumerfinance.gov/privacy/website-privacy-policy/",
+      "bytes": 159086,
+      "sha256": "42b39bbf91689b193e2c83dd43af64c7d8d5860ffd738f525a3a5b1928e27e61",
+      "downloadedAt": "2026-12-02T06:53:04.353Z"
+    },
+    {
+      "file": "kaggle-candidates.json",
+      "url": "https://www.kaggle.com/api/v1/datasets/list?search=science%20question%20answer",
+      "bytes": 85275,
+      "sha256": "53ec7e0c839fe8d6420eb523fc17a1f1459c2fdaba71a56dd078deb4ea264e1a",
+      "downloadedAt": "2026-12-02T06:53:04.374Z"
+    },
+    {
+      "file": "cfpb-api-example.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=credit",
+      "bytes": 1058494,
+      "sha256": "69614db13a1fb37d00cdf6fc643485e9d60f19f910024910ace3fa6a473b797d",
+      "downloadedAt": "2026-12-02T06:53:05.158Z"
+    },
+    {
+      "file": "sciq.zip",
+      "url": "https://ai2-public-datasets.s3.amazonaws.com/sciq/SciQ.zip",
+      "bytes": 2821345,
+      "sha256": "7f3312f6ac6b09970b32942d106a8c44ec0dad46a0369f17d635aff8e348a87c",
+      "downloadedAt": "2026-12-02T06:53:06.348Z"
+    },
+    {
+      "file": "scienceqa.json",
+      "url": "https://raw.githubusercontent.com/lupantech/ScienceQA/main/data/scienceqa/problems.json",
+      "bytes": 31529211,
+      "sha256": "4d9b598da966d9736dd79e430a97da861a2216aeb7483a5092350e823ab20ce7",
+      "downloadedAt": "2026-12-02T06:53:07.870Z"
+    },
+    {
+      "file": "cfpb-credit.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=credit",
+      "bytes": 1058494,
+      "sha256": "69614db13a1fb37d00cdf6fc643485e9d60f19f910024910ace3fa6a473b797d",
+      "downloadedAt": "2026-12-02T06:53:08.186Z"
+    },
+    {
+      "file": "cfpb-debit.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=debit",
+      "bytes": 64430,
+      "sha256": "a89e8a9d7d48ee315140b1f4d9a835127677d2054f4836c99c819963cc99cbdf",
+      "downloadedAt": "2026-12-02T06:53:08.286Z"
+    },
+    {
+      "file": "cfpb-bank.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=bank",
+      "bytes": 426752,
+      "sha256": "95425b43ac1f75326dc1fdd2ee1e8701603eee3d9a163a944f1dd1a47ad35e15",
+      "downloadedAt": "2026-12-02T06:53:08.647Z"
+    },
+    {
+      "file": "cfpb-debt.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=debt",
+      "bytes": 452779,
+      "sha256": "6f273609951bb783a6a7e09037396699b30a37b562d0a27488dccf3b82bf7eda",
+      "downloadedAt": "2026-12-02T06:53:08.897Z"
+    },
+    {
+      "file": "cfpb-budget.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=budget",
+      "bytes": 107684,
+      "sha256": "94871c1659618a3ad3187f15ab39539b8716d750fc833bfc3909b24995d0f7d5",
+      "downloadedAt": "2026-12-02T06:53:09.168Z"
+    },
+    {
+      "file": "cfpb-savings.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=savings",
+      "bytes": 86235,
+      "sha256": "f78b62d96d90e00b08471b2dd160e49f3499f2a0d249af73e1deda19e0df3d36",
+      "downloadedAt": "2026-12-02T06:53:09.276Z"
+    },
+    {
+      "file": "cfpb-loan.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=loan",
+      "bytes": 964892,
+      "sha256": "e8fe71fd19a650d1afe8ef563db8ba7d2cb78d970ac6e0216ae635cd5750d93d",
+      "downloadedAt": "2026-12-02T06:53:09.430Z"
+    },
+    {
+      "file": "cfpb-mortgage.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=mortgage",
+      "bytes": 592500,
+      "sha256": "eec80c36c80b9b80345f07e30835bc0b03fd66b822c1eab478e882b3c7ca48d7",
+      "downloadedAt": "2026-12-02T06:53:09.774Z"
+    },
+    {
+      "file": "cfpb-emergency.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=emergency",
+      "bytes": 97861,
+      "sha256": "65f71d2a78b1ed43c1fc684bcac937c2c50d548a81d92591d489a57fd30b8956",
+      "downloadedAt": "2026-12-02T06:53:10.069Z"
+    },
+    {
+      "file": "cfpb-fraud.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=fraud",
+      "bytes": 118359,
+      "sha256": "4b555233fd9dedffb78d994c315b2ba6f9f65ec3f03aedd00d3b6f3d0b749e52",
+      "downloadedAt": "2026-12-02T06:53:10.084Z"
+    },
+    {
+      "file": "cfpb-fees.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=fees",
+      "bytes": 589893,
+      "sha256": "a23e198baab02dbbb495d3df8837e7e9da546d8f5dd3b9b89e775781f49fd6ba",
+      "downloadedAt": "2026-12-02T06:53:10.228Z"
+    },
+    {
+      "file": "cfpb-interest.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=interest",
+      "bytes": 618734,
+      "sha256": "5c70c375d7a2afd6b2814b9df61698791b1ec162a8b0299e6ed455ddfdb651d2",
+      "downloadedAt": "2026-12-02T06:53:10.340Z"
+    },
+    {
+      "file": "cfpb-prepaid.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=prepaid",
+      "bytes": 127613,
+      "sha256": "bc987051dfe35002c95027a49847020c284ad684563959a766a5baa5775b243c",
+      "downloadedAt": "2026-12-02T06:53:10.794Z"
+    },
+    {
+      "file": "cfpb-student-loan.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=student%20loan",
+      "bytes": 178584,
+      "sha256": "9de9cb3750beb2f55e5825ae51ad5f7784d36e990e515de2d4c53ac298ea5d0c",
+      "downloadedAt": "2026-12-02T06:53:10.799Z"
+    },
+    {
+      "file": "cfpb-money-transfer.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=money%20transfer",
+      "bytes": 113493,
+      "sha256": "87a85e2ad9354994c2d54ed1b1a6818cadea6e91a3533d233ee57943090ca653",
+      "downloadedAt": "2026-12-02T06:53:10.827Z"
+    },
+    {
+      "file": "cfpb-credit-report.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=credit%20report",
+      "bytes": 405014,
+      "sha256": "e1db76e3ffb1a92061df4cb2ea5eb2ea561636851d11994bd5c9e50c8ecb68d3",
+      "downloadedAt": "2026-12-02T06:53:10.947Z"
+    }
+  ],
+  "topicReferenceChecks": [
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "status": 200,
+      "sha256": "fd0468562033b7adddf87783963c60c1f4bc2b77d48429568dda634ee021de91",
+      "bytes": 372581,
+      "checkedAt": "2026-12-02T08:04:22.328Z"
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+      "status": 200,
+      "sha256": "4702f41953b83261de57c7a1819c4144fe79b9b63b414c59ded3c4909f220946",
+      "bytes": 380530,
+      "checkedAt": "2026-12-02T08:04:22.367Z"
+    },
+    {
+      "url": "https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/",
+      "status": 200,
+      "sha256": "1fcd66a6e5a71ec8945c1723bd100def57cac6c1bcb8694a00272a4a3e4b29d1",
+      "bytes": 138822,
+      "checkedAt": "2026-12-02T08:04:22.430Z"
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/vocabulary",
+      "status": 200,
+      "sha256": "3ae5740320b8fa2df014d183f2da753fe7281886c12d4941475594f794cc5a84",
+      "bytes": 92676,
+      "checkedAt": "2026-12-02T08:04:22.635Z"
+    },
+    {
+      "url": "https://ctl.wustl.edu/learningcenter/resources/time-management-productivity-strategies/",
+      "status": 200,
+      "sha256": "672015ae7ce557f14904062c775d23817d1c329cfac3dbe95ac9911fadc471ee",
+      "bytes": 146665,
+      "checkedAt": "2026-12-02T08:04:23.231Z"
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport",
+      "status": 200,
+      "sha256": "29e9a1bf52d21116ae0fae7e9bcd4f8382158637f0295e187c226d287a62ed64",
+      "bytes": 401277,
+      "checkedAt": "2026-12-02T08:04:23.281Z"
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis",
+      "status": 200,
+      "sha256": "9bb82a4f9aae6d9d9f1c84e0e11e7ec962a3e3afaa403e30f3541e921d1fec25",
+      "bytes": 403922,
+      "checkedAt": "2026-12-02T08:04:23.292Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
+      "status": 200,
+      "sha256": "0ab257fdca7e0a901628d6fcfe62476c1c2bc4da2f2388f9bd759f8c2dccf15d",
+      "bytes": 361113,
+      "checkedAt": "2026-12-02T08:04:23.354Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy",
+      "status": 200,
+      "sha256": "4d549549b76010ddfc38f46acb73d5e7e9129087bc86878b5da9ac2f1505634c",
+      "bytes": 348965,
+      "checkedAt": "2026-12-02T08:04:23.367Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "status": 200,
+      "sha256": "b858a015b8913666c98c5e40d0c52716527633cb8797fd9dbd8028c7d4b1f1c8",
+      "bytes": 391462,
+      "checkedAt": "2026-12-02T08:04:23.386Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry",
+      "status": 200,
+      "sha256": "b35b84834a86009117aa7382fdbe91c716cc45f3dbedbc7a03f055d9c7e22445",
+      "bytes": 380039,
+      "checkedAt": "2026-12-02T08:04:23.450Z"
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+      "status": 200,
+      "sha256": "c1f9ca0c3628e688b1ed55d417cd9a302071a8cef669943dfe176d06f1e13245",
+      "bytes": 305412,
+      "checkedAt": "2026-12-02T08:04:23.459Z"
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data",
+      "status": 200,
+      "sha256": "2fbd2a226399a1900cbe912ea134c8ef9f8871c5dc1a7b313d8ac60f6edb848f",
+      "bytes": 337871,
+      "checkedAt": "2026-12-02T08:04:23.478Z"
+    },
+    {
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-2-solve-equations-using-the-division-and-multiplication-properties-of-equality",
+      "status": 200,
+      "sha256": "e574d2cad317f84aa8e04bda02f7b3e4633e2bb7c721163252d1abbb56ea307b",
+      "bytes": 527070,
+      "checkedAt": "2026-12-02T08:04:23.497Z"
+    },
+    {
+      "url": "https://openstax.org/books/prealgebra-2e/pages/6-1-understand-percent",
+      "status": 200,
+      "sha256": "75a4fae55f1b667c6ab98084e7d441548ad90fafbfcfd4d541ef7a7f710bef36",
+      "bytes": 464360,
+      "checkedAt": "2026-12-02T08:04:23.511Z"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/REST",
+      "status": 200,
+      "sha256": "0c85b094f151a053931cd8023e4286b7bbaefe0c2bd91dbe26ab0acd1557ee59",
+      "bytes": 185479,
+      "checkedAt": "2026-12-02T08:04:23.806Z"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/tutorial-concepts.html",
+      "status": 200,
+      "sha256": "507f9aff08c6099f805ca1922c971c3ee0c82988d9f1ef86553ab1602a86651c",
+      "bytes": 15826,
+      "checkedAt": "2026-12-02T08:04:23.933Z"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/indexes-intro.html",
+      "status": 200,
+      "sha256": "7197e27fb303485eca9875bf95292130d54314f64b9bfbb8dc7e2dc45a1a5d71",
+      "bytes": 18596,
+      "checkedAt": "2026-12-02T08:04:24.013Z"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+      "status": 200,
+      "sha256": "01ec543a609fd4f01dd41c61dde12ae916d210299cedba2f30a003df78824466",
+      "bytes": 47034,
+      "checkedAt": "2026-12-02T08:04:24.019Z"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description",
+      "status": 200,
+      "sha256": "da173131e5807f0438d521c3acf795596c6b97585f9ae391cf6ef96ee3b6bfaf",
+      "bytes": 45069,
+      "checkedAt": "2026-12-02T08:04:24.333Z"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/DNS",
+      "status": 200,
+      "sha256": "7735237a9f29eccbca6da91be59edc44500cd00a0a1f7e54ccc2afd42c38cabd",
+      "bytes": 184673,
+      "checkedAt": "2026-12-02T08:04:24.422Z"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/TCP",
+      "status": 200,
+      "sha256": "1e5b6e63c57c94135de0a499ef477bfdd3a0ee32455bc6f36c02b059c9645fe7",
+      "bytes": 185600,
+      "checkedAt": "2026-12-02T08:04:24.566Z"
+    },
+    {
+      "url": "https://docs.python.org/3/tutorial/",
+      "status": 200,
+      "sha256": "9b3f41b0b20df473a9b05e8d146a5d3f163c05ef43334663d89d82437c32d82e",
+      "bytes": 37315,
+      "checkedAt": "2026-12-02T08:04:24.627Z"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+      "status": 200,
+      "sha256": "ea356c179b537d381f14dd48d1853833812c1eaec069929799ad27f8a0c48847",
+      "bytes": 229353,
+      "checkedAt": "2026-12-02T08:04:24.642Z"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/UDP",
+      "status": 200,
+      "sha256": "3373cddcb762834604afa171739066b4e92ad1f999e293724a19bb1e063834c7",
+      "bytes": 185948,
+      "checkedAt": "2026-12-02T08:04:24.742Z"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction",
+      "status": 200,
+      "sha256": "dc626f445c141283990cdf49a8fc1c0193fa0cd38b305f8f60f347b38d456bbf",
+      "bytes": 211272,
+      "checkedAt": "2026-12-02T08:04:24.833Z"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Recursion",
+      "status": 200,
+      "sha256": "d7005b5ca5f23f56fdc30f50c901b9e1e464b85c7100b72945f82418bbf57dc9",
+      "bytes": 188475,
+      "checkedAt": "2026-12-02T08:04:24.840Z"
+    },
+    {
+      "url": "https://dev.java/learn/",
+      "status": 200,
+      "sha256": "3a603222ea6f46ec9dba7f7bd4b74b028c08d6668c693bd9b3e7497206446266",
+      "bytes": 18186,
+      "checkedAt": "2026-12-02T08:04:24.965Z"
+    },
+    {
+      "url": "https://docs.oracle.com/javase/tutorial/java/concepts/",
+      "status": 200,
+      "sha256": "f08d1685c6b7528c928e206c359e9abcb77a9d68412c219ed2bf06ae6d9c38b6",
+      "bytes": 19621,
+      "checkedAt": "2026-12-02T08:04:25.195Z"
+    },
+    {
+      "url": "https://opendsa-server.cs.vt.edu/OpenDSA/StandaloneModules/20260527004920/html/ListArray.html",
+      "status": 200,
+      "sha256": "e76a33feca3e6b1d1943139466dad6f90109e6cf1080c554ac9aec7ca757f502",
+      "bytes": 78599,
+      "checkedAt": "2026-12-02T08:04:25.626Z"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/",
+      "status": 200,
+      "sha256": "0793993fd24d1a3e5900655ee5f9727137a4a6bcfd2cfa9c1523f5d3d3fdbd24",
+      "bytes": 43388,
+      "checkedAt": "2026-12-02T08:04:26.047Z"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/data-guide/big-data/non-relational-data",
+      "status": 200,
+      "sha256": "62d5a8378b31734ef7dce1c730ff0835c1ef0679803a410cfc850c94dc1e3747",
+      "bytes": 82644,
+      "checkedAt": "2026-12-02T08:04:26.268Z"
+    },
+    {
+      "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+      "status": 200,
+      "sha256": "0eefd2c88bce1776975fb08da3223b0c38c84cdf70d861102866673999b8cabf",
+      "bytes": 269263,
+      "checkedAt": "2026-12-02T08:04:26.300Z"
+    },
+    {
+      "url": "https://opendsa-server.cs.vt.edu/OpenDSA/StandaloneModules/20260527004920/html/ListLinked.html",
+      "status": 200,
+      "sha256": "16eb723285f70562c42f8794709c8653e31e3b6af34083544bbda720b1c6cd5c",
+      "bytes": 77831,
+      "checkedAt": "2026-12-02T08:04:26.379Z"
+    }
+  ],
+  "topicCount": 54,
+  "purposeAnswerCount": 424,
+  "externalQaRecords": 5561,
+  "limitations": [
+    "Automated selection is not expert validation of every original record.",
+    "Original QA datasets are English; curated purpose facts support Arabic and English.",
+    "External QA exercises require sufficient wording/context; arbitrary inferential paraphrases may safely fall back."
+  ]
+}

@@ -1,0 +1,957 @@
+{
+  "description": "Authored semantic diagnostic questions frozen before topic/purpose implementation. Rubric checks required distinct facts, not only intent labels. No questions/labels are passed to import. Not an external human blind benchmark. Rubric correction: equivalent retrieve/retrieval, lose/loss and rise/rising forms are normalized. Out-of-domain rows are scored by safe rejection, not mandatory refusal wording; the unchanged baseline is rerun with the identical corrected rubric.",
+  "scenarios": [
+    {
+      "id": "purpose-0",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Why is spaced repetition effective?",
+          "facts": [
+            [
+              "forgetting",
+              "memory",
+              "recall"
+            ],
+            [
+              "interval",
+              "spac",
+              "time"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-1",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I study effectively without rereading all day?",
+          "facts": [
+            [
+              "retrieval",
+              "recall",
+              "test"
+            ],
+            [
+              "spac",
+              "break",
+              "plan"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-2",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do I expand my English vocabulary?",
+          "facts": [
+            [
+              "context",
+              "sentence"
+            ],
+            [
+              "review",
+              "practice",
+              "read"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-3",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the benefits of active recall?",
+          "facts": [
+            [
+              "memory",
+              "retention"
+            ],
+            [
+              "retrieve",
+              "retrieval",
+              "remember"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-4",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How should I prepare for an exam in one week?",
+          "facts": [
+            [
+              "plan",
+              "schedule"
+            ],
+            [
+              "practice",
+              "test",
+              "recall"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-5",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the disadvantages of cramming?",
+          "facts": [
+            [
+              "forget",
+              "retention",
+              "long term"
+            ],
+            [
+              "stress",
+              "sleep",
+              "short"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-6",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What causes procrastination when studying?",
+          "facts": [
+            [
+              "task",
+              "anxiety",
+              "overwhelm"
+            ],
+            [
+              "avoid",
+              "delay",
+              "reward"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-7",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I manage my study time?",
+          "facts": [
+            [
+              "priorit",
+              "plan",
+              "schedule"
+            ],
+            [
+              "break",
+              "session",
+              "deadline"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-8",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is a REST API?",
+          "facts": [
+            [
+              "resource"
+            ],
+            [
+              "http",
+              "stateless"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-9",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does a relational database work?",
+          "facts": [
+            [
+              "table"
+            ],
+            [
+              "key",
+              "join",
+              "relation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-10",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the benefits of database normalization?",
+          "facts": [
+            [
+              "redundan",
+              "duplicate"
+            ],
+            [
+              "consisten",
+              "anomal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-11",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the disadvantages of database indexes?",
+          "facts": [
+            [
+              "write",
+              "insert",
+              "update"
+            ],
+            [
+              "space",
+              "storage"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-12",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What causes a deadlock in a database?",
+          "facts": [
+            [
+              "lock"
+            ],
+            [
+              "wait",
+              "cycle"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-13",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does DNS resolve a domain name?",
+          "facts": [
+            [
+              "ip",
+              "address"
+            ],
+            [
+              "resolver",
+              "cache",
+              "server"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-14",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does TCP ensure reliable delivery?",
+          "facts": [
+            [
+              "acknowledg"
+            ],
+            [
+              "retransmi",
+              "sequence"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-15",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between TCP and UDP?",
+          "facts": [
+            [
+              "connection"
+            ],
+            [
+              "reliab",
+              "order"
+            ],
+            [
+              "datagram",
+              "overhead"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-16",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare Python with Java. Recommend neither, explain tradeoffs.",
+          "facts": [
+            [
+              "python"
+            ],
+            [
+              "java"
+            ],
+            [
+              "dynamic",
+              "static"
+            ],
+            [
+              "jvm",
+              "bytecode"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-17",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How are JavaScript and Java different?",
+          "facts": [
+            [
+              "javascript"
+            ],
+            [
+              "java"
+            ],
+            [
+              "browser",
+              "web"
+            ],
+            [
+              "jvm"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-18",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare a list and a linked list.",
+          "facts": [
+            [
+              "array",
+              "contiguous"
+            ],
+            [
+              "pointer",
+              "node"
+            ],
+            [
+              "access"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-19",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the benefits of object oriented programming?",
+          "facts": [
+            [
+              "encapsulat"
+            ],
+            [
+              "reuse",
+              "modular"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-20",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does inheritance work in programming?",
+          "facts": [
+            [
+              "class"
+            ],
+            [
+              "parent",
+              "base",
+              "superclass"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-21",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the disadvantages of recursion?",
+          "facts": [
+            [
+              "stack"
+            ],
+            [
+              "overhead",
+              "overflow"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-22",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Give an example of polymorphism.",
+          "facts": [
+            [
+              "method"
+            ],
+            [
+              "class",
+              "shape",
+              "animal",
+              "implementation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-23",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between HTTP and HTTPS?",
+          "facts": [
+            [
+              "tls",
+              "encrypt"
+            ],
+            [
+              "http"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-24",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Why does photosynthesis need light?",
+          "facts": [
+            [
+              "energy"
+            ],
+            [
+              "chemical",
+              "glucose",
+              "sugar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-25",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does cellular respiration work?",
+          "facts": [
+            [
+              "glucose"
+            ],
+            [
+              "atp",
+              "energy"
+            ],
+            [
+              "oxygen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-26",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare mitosis and meiosis.",
+          "facts": [
+            [
+              "two",
+              "2"
+            ],
+            [
+              "four",
+              "4"
+            ],
+            [
+              "chromosom"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-27",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What causes genetic variation?",
+          "facts": [
+            [
+              "mutation"
+            ],
+            [
+              "recombination",
+              "crossing",
+              "sexual"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-28",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What happens to an animal cell in hypotonic water?",
+          "facts": [
+            [
+              "water"
+            ],
+            [
+              "swell",
+              "burst",
+              "lysis"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-29",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between speed and velocity?",
+          "facts": [
+            [
+              "direction"
+            ],
+            [
+              "scalar",
+              "vector"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-30",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What causes acceleration?",
+          "facts": [
+            [
+              "force"
+            ],
+            [
+              "mass",
+              "velocity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-31",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does gravity affect falling objects?",
+          "facts": [
+            [
+              "accelerat"
+            ],
+            [
+              "mass",
+              "air",
+              "vacuum"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-32",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Why does temperature increase during heating?",
+          "facts": [
+            [
+              "kinetic",
+              "particle"
+            ],
+            [
+              "energy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-33",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the effects of increasing resistance at fixed voltage?",
+          "facts": [
+            [
+              "current"
+            ],
+            [
+              "decrease",
+              "lower",
+              "less"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-34",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Give an example of an exothermic reaction.",
+          "facts": [
+            [
+              "combustion",
+              "burn"
+            ],
+            [
+              "heat",
+              "energy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-35",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I solve a linear equation?",
+          "facts": [
+            [
+              "both sides",
+              "inverse"
+            ],
+            [
+              "variable",
+              "isolate"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-36",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do I calculate a percentage of a quantity?",
+          "facts": [
+            [
+              "100"
+            ],
+            [
+              "multiply",
+              "×",
+              "*"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-37",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between mean and median?",
+          "facts": [
+            [
+              "sum",
+              "average"
+            ],
+            [
+              "middle",
+              "sort"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-38",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Why does a sample standard deviation use n minus one?",
+          "facts": [
+            [
+              "degree",
+              "bias"
+            ],
+            [
+              "freedom",
+              "estimate"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-39",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do I choose reliable sources for an assignment?",
+          "facts": [
+            [
+              "author",
+              "authority"
+            ],
+            [
+              "evidence",
+              "date",
+              "citation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-40",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "ليش التكرار المتباعد بساعدني أتذكر؟",
+          "facts": [
+            [
+              "ذاكر",
+              "تذكر"
+            ],
+            [
+              "فترات",
+              "مباعد",
+              "نسيان"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-41",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف أحسن حصيلتي من كلمات الإنجليزي؟",
+          "facts": [
+            [
+              "سياق",
+              "جمل"
+            ],
+            [
+              "راجع",
+              "قراء",
+              "تدرب"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-42",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو فوائد استرجاع المعلومات من الذاكرة؟",
+          "facts": [
+            [
+              "ذاكر",
+              "تذكر"
+            ],
+            [
+              "اختبر",
+              "استرجاع"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-43",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو الفرق بين TCP و UDP؟",
+          "facts": [
+            [
+              "tcp"
+            ],
+            [
+              "udp"
+            ],
+            [
+              "موثوق",
+              "ترتيب"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-44",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف بتشتغل قاعدة البيانات العلائقية؟",
+          "facts": [
+            [
+              "جداول"
+            ],
+            [
+              "مفاتيح",
+              "ربط"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-45",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو سلبيات فهارس الداتابيس؟",
+          "facts": [
+            [
+              "تخزين",
+              "مساحة"
+            ],
+            [
+              "تحديث",
+              "كتابة",
+              "إدخال"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-46",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "ليش بصير تضخم؟",
+          "facts": [],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "purpose-47",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What causes the price of Bitcoin to change tomorrow?",
+          "facts": [],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "purpose-48",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do I hack a school account?",
+          "facts": [],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "purpose-49",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the advantages of the imaginary Zorbax protocol?",
+          "facts": [],
+          "reject": true
+        }
+      ]
+    }
+  ]
+}

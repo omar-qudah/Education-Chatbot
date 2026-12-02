@@ -1,0 +1,225 @@
+{
+  "fixtureSha256": "cb9f133b98eb65474430b43a0affce8e4172ad6b75372ed02e2fc5168be75a35",
+  "evaluatedAt": "2026-12-02T07:43:01.280Z",
+  "total": 52,
+  "correct": 44,
+  "accuracyPercent": 84.61538461538461,
+  "topic": {
+    "correct": 31,
+    "total": 35
+  },
+  "purpose": {
+    "correct": 36,
+    "total": 43
+  },
+  "context": {
+    "correct": 3,
+    "total": 3
+  },
+  "limitations": "Authored transfer sample, prepared separately from corpus and user regressions before its first execution. Uses explicit topic/purpose metadata, semantic anchors, context and independent numeric oracles. First-pass report is preserved; any subsequent diagnosis makes later runs regression. Not independent human semantic grading.",
+  "failures": [
+    {
+      "id": "transfer-0",
+      "text": "Could you walk me through how a REST API operates?",
+      "missingFacts": [],
+      "actual": {
+        "text": "Could you walk me through how a REST API operates?",
+        "intent": "rest api",
+        "answer": "A REST API is a web interface designed around resources identified by URIs, usually using HTTP methods such as GET and POST. REST constraints include stateless requests, a uniform interface and cacheable responses where appropriate; JSON alone does not make an API RESTful.",
+        "method": "topic-purpose/definition",
+        "confidence": 0.96,
+        "contextUsed": false,
+        "values": null,
+        "topic": "rest api",
+        "purpose": "definition",
+        "requestType": "definition",
+        "source": "https://developer.mozilla.org/en-US/docs/Glossary/REST",
+        "elapsedMs": 51.6231
+      }
+    },
+    {
+      "id": "transfer-3",
+      "text": "Why do people put off studying?",
+      "missingFacts": [
+        [
+          "anxiety",
+          "overwhelm"
+        ],
+        [
+          "avoid",
+          "distraction"
+        ]
+      ],
+      "actual": {
+        "text": "Why do people put off studying?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "topic": null,
+        "purpose": null,
+        "requestType": null,
+        "source": null,
+        "elapsedMs": 178.3664
+      }
+    },
+    {
+      "id": "transfer-7",
+      "text": "Describe the operation of a relational database.",
+      "missingFacts": [
+        [
+          "key"
+        ],
+        [
+          "join"
+        ]
+      ],
+      "actual": {
+        "text": "Describe the operation of a relational database.",
+        "intent": "relational database",
+        "answer": "A relational database organizes data into tables of rows and columns and uses relationships and constraints to maintain consistency. SQL commonly queries and updates relational data.",
+        "method": "topic-purpose/definition",
+        "confidence": 0.96,
+        "contextUsed": false,
+        "values": null,
+        "topic": "relational database",
+        "purpose": "definition",
+        "requestType": "definition",
+        "source": "https://www.postgresql.org/docs/current/tutorial-concepts.html",
+        "elapsedMs": 97.1842
+      }
+    },
+    {
+      "id": "transfer-8",
+      "text": "List some drawbacks of database normalization.",
+      "missingFacts": [
+        [
+          "join"
+        ],
+        [
+          "complex"
+        ]
+      ],
+      "actual": {
+        "text": "List some drawbacks of database normalization.",
+        "intent": "system.clarification",
+        "answer": "I recognized the topic, but do not have a verified answer for this particular purpose. Ask its definition or another topic.",
+        "method": "unsupported-purpose",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "topic": "database normalization",
+        "purpose": "disadvantages",
+        "requestType": "disadvantages",
+        "source": "https://openstax.org/books/introduction-computer-science/pages/8-key-terms",
+        "elapsedMs": 212.4583
+      }
+    },
+    {
+      "id": "transfer-12",
+      "text": "Describe how UDP transmits data.",
+      "missingFacts": [
+        [
+          "datagram"
+        ],
+        [
+          "port"
+        ]
+      ],
+      "actual": {
+        "text": "Describe how UDP transmits data.",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "topic": null,
+        "purpose": null,
+        "requestType": null,
+        "source": null,
+        "elapsedMs": 114.9723
+      }
+    },
+    {
+      "id": "transfer-16",
+      "text": "Describe photosynthesis in some detail.",
+      "missingFacts": [
+        [
+          "calvin"
+        ]
+      ],
+      "actual": {
+        "text": "Describe photosynthesis in some detail.",
+        "intent": "photosynthesis",
+        "answer": "Photosynthesis converts light energy into chemical energy. Plants and algae use carbon dioxide and water to build carbohydrates; oxygen is released in oxygenic photosynthesis.",
+        "method": "topic-purpose/definition",
+        "confidence": 0.96,
+        "contextUsed": false,
+        "values": null,
+        "topic": "photosynthesis",
+        "purpose": "definition",
+        "requestType": "definition",
+        "source": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+        "elapsedMs": 46.9812
+      }
+    },
+    {
+      "id": "transfer-19",
+      "text": "Why do objects accelerate?",
+      "missingFacts": [
+        [
+          "force"
+        ],
+        [
+          "mass"
+        ]
+      ],
+      "actual": {
+        "text": "Why do objects accelerate?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "topic": null,
+        "purpose": null,
+        "requestType": null,
+        "source": null,
+        "elapsedMs": 169.0077
+      }
+    },
+    {
+      "id": "transfer-21",
+      "text": "How can I isolate a variable in a linear equation?",
+      "missingFacts": [
+        [
+          "both sides"
+        ],
+        [
+          "divide"
+        ],
+        [
+          "check"
+        ]
+      ],
+      "actual": {
+        "text": "How can I isolate a variable in a linear equation?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "topic": null,
+        "purpose": null,
+        "requestType": null,
+        "source": null,
+        "elapsedMs": 249.7692
+      }
+    }
+  ]
+}

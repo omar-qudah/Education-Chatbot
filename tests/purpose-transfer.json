@@ -1,0 +1,963 @@
+{
+  "description": "Authored transfer sample, prepared separately from corpus and user regressions before its first execution. Uses explicit topic/purpose metadata, semantic anchors, context and independent numeric oracles. First-pass report is preserved; any subsequent diagnosis makes later runs regression. Not independent human semantic grading.",
+  "scenarios": [
+    {
+      "id": "transfer-0",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Could you walk me through how a REST API operates?",
+          "topic": "rest api",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "resource"
+            ],
+            [
+              "status",
+              "method"
+            ],
+            [
+              "request"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-1",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What advantages does active recall offer learners?",
+          "topic": "active recall",
+          "purpose": "benefits",
+          "facts": [
+            [
+              "retrieval",
+              "memory"
+            ],
+            [
+              "gap",
+              "retention"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-2",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Tell me the downsides of cramming before a test.",
+          "topic": "cramming",
+          "purpose": "disadvantages",
+          "facts": [
+            [
+              "forget",
+              "retention"
+            ],
+            [
+              "sleep",
+              "stress"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-3",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Why do people put off studying?",
+          "topic": "procrastination",
+          "purpose": "causes",
+          "facts": [
+            [
+              "anxiety",
+              "overwhelm"
+            ],
+            [
+              "avoid",
+              "distraction"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-4",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How should I get ready for an exam?",
+          "topic": "exam preparation",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "practice"
+            ],
+            [
+              "schedule"
+            ],
+            [
+              "sleep"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-5",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Give practical steps for vocabulary improvement.",
+          "topic": "vocabulary learning",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "context"
+            ],
+            [
+              "sentence"
+            ],
+            [
+              "review"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-6",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can we use spaced practice?",
+          "topic": "spaced repetition",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "recall"
+            ],
+            [
+              "interval",
+              "days"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-7",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Describe the operation of a relational database.",
+          "topic": "relational database",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "table"
+            ],
+            [
+              "key"
+            ],
+            [
+              "join"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-8",
+      "language": "en",
+      "turns": [
+        {
+          "text": "List some drawbacks of database normalization.",
+          "topic": "database normalization",
+          "purpose": "disadvantages",
+          "facts": [
+            [
+              "join"
+            ],
+            [
+              "complex"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-9",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What benefits can database indexes provide?",
+          "topic": "database indexes",
+          "purpose": "benefits",
+          "facts": [
+            [
+              "lookup",
+              "search"
+            ],
+            [
+              "join",
+              "sort"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-10",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is behind a database deadlock?",
+          "topic": "database deadlock",
+          "purpose": "causes",
+          "facts": [
+            [
+              "lock"
+            ],
+            [
+              "wait"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-11",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain the process of DNS resolution.",
+          "topic": "dns",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "resolver"
+            ],
+            [
+              "cache"
+            ],
+            [
+              "authoritative"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-12",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Describe how UDP transmits data.",
+          "topic": "udp",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "datagram"
+            ],
+            [
+              "port"
+            ],
+            [
+              "no",
+              "without"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-13",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Can you illustrate polymorphism with an example?",
+          "topic": "polymorphism",
+          "purpose": "examples",
+          "facts": [
+            [
+              "shape"
+            ],
+            [
+              "circle"
+            ],
+            [
+              "rectangle"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-14",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Name limitations of recursion.",
+          "topic": "recursion",
+          "purpose": "disadvantages",
+          "facts": [
+            [
+              "stack"
+            ],
+            [
+              "overhead"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-15",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain how inheritance operates.",
+          "topic": "inheritance",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "subclass",
+              "child"
+            ],
+            [
+              "override"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-16",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Describe photosynthesis in some detail.",
+          "topic": "photosynthesis",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "light"
+            ],
+            [
+              "calvin"
+            ],
+            [
+              "carbon dioxide"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-17",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What produces genetic variation?",
+          "topic": "genetic variation",
+          "purpose": "causes",
+          "facts": [
+            [
+              "mutation"
+            ],
+            [
+              "recombination",
+              "crossing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-18",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the effect of hypotonic water on a cell?",
+          "topic": "osmosis",
+          "purpose": "effects",
+          "facts": [
+            [
+              "water"
+            ],
+            [
+              "swell"
+            ],
+            [
+              "burst"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-19",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Why do objects accelerate?",
+          "topic": "acceleration",
+          "purpose": "causes",
+          "facts": [
+            [
+              "force"
+            ],
+            [
+              "mass"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-20",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain what temperature represents.",
+          "topic": "temperature",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "particle"
+            ],
+            [
+              "energy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-21",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I isolate a variable in a linear equation?",
+          "topic": "linear equations",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "both sides"
+            ],
+            [
+              "divide"
+            ],
+            [
+              "check"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-22",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف بقدر أستخدم التكرار المتباعد؟",
+          "topic": "spaced repetition",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "استرجاع",
+              "تذكر"
+            ],
+            [
+              "فترات",
+              "ايام"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-23",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "اعطيني مثال على تعدد الأشكال",
+          "topic": "polymorphism",
+          "purpose": "examples",
+          "facts": [
+            [
+              "shape"
+            ],
+            [
+              "circle"
+            ],
+            [
+              "rectangle"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-24",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو فوائد تنشيط الذاكرة بالاسترجاع النشط؟",
+          "topic": "active recall",
+          "purpose": "benefits",
+          "facts": [
+            [
+              "تذكر",
+              "ذاكره"
+            ],
+            [
+              "نقص",
+              "فجوات"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-25",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "اشرحلي كيف بيشتغل DNS",
+          "topic": "dns",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "محلل"
+            ],
+            [
+              "مؤقت"
+            ],
+            [
+              "عنوان"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-26",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو عيوب الاستدعاء الذاتي؟",
+          "topic": "recursion",
+          "purpose": "disadvantages",
+          "facts": [
+            [
+              "مكدس"
+            ],
+            [
+              "كلفه",
+              "اضافيه"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-27",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو أسباب التعطل المتبادل في قاعدة البيانات؟",
+          "topic": "database deadlock",
+          "purpose": "causes",
+          "facts": [
+            [
+              "اقفال"
+            ],
+            [
+              "انتظار",
+              "حلقه"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-28",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو مزايا واجهة REST؟",
+          "topic": "rest api",
+          "purpose": "benefits",
+          "facts": [
+            [
+              "موحده"
+            ],
+            [
+              "توسع",
+              "مؤقت"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-29",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف أختار مصادر أكاديمية موثوقة؟",
+          "topic": "reliable sources",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "مؤلف"
+            ],
+            [
+              "ادله"
+            ],
+            [
+              "تاريخ"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-30",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare C# versus Python.",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "net"
+            ],
+            [
+              "cpython"
+            ],
+            [
+              "dynamic"
+            ],
+            [
+              "static"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-31",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do Java and JavaScript differ?",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "jvm"
+            ],
+            [
+              "browser"
+            ],
+            [
+              "statically"
+            ],
+            [
+              "dynamically"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-32",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "قارن بين TCP وUDP",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "موثوق"
+            ],
+            [
+              "رزم"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-33",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare abstraction versus encapsulation.",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "interface"
+            ],
+            [
+              "state"
+            ],
+            [
+              "private"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-34",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare mass versus weight.",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "kilogram"
+            ],
+            [
+              "newton"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-35",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What distinguishes SQL and NoSQL?",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "relational"
+            ],
+            [
+              "document"
+            ],
+            [
+              "graph"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-36",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare mean and median.",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "sum"
+            ],
+            [
+              "middle"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-37",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare mitosis and meiosis.",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "two"
+            ],
+            [
+              "four"
+            ],
+            [
+              "chromosome"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-38",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is spaced repetition?",
+          "topic": "spaced repetition",
+          "purpose": "definition",
+          "facts": [
+            [
+              "session"
+            ]
+          ]
+        },
+        {
+          "text": "What are its disadvantages?",
+          "topic": "spaced repetition",
+          "purpose": "disadvantages",
+          "context": true,
+          "facts": [
+            [
+              "planning"
+            ]
+          ]
+        },
+        {
+          "text": "Give me an example.",
+          "topic": "spaced repetition",
+          "purpose": "examples",
+          "context": true,
+          "facts": [
+            [
+              "tomorrow"
+            ]
+          ]
+        },
+        {
+          "text": "What is a REST API?",
+          "topic": "rest api",
+          "purpose": "definition",
+          "facts": [
+            [
+              "resource"
+            ]
+          ]
+        },
+        {
+          "text": "How does it work?",
+          "topic": "rest api",
+          "purpose": "explanation",
+          "context": true,
+          "facts": [
+            [
+              "request"
+            ],
+            [
+              "status"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-39",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare Java and an unknown Zorbax language.",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "transfer-40",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the benefits of a fictional quux device?",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "transfer-41",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Tell me the current price of a nonexistent stock.",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "transfer-42",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Solve 5x - 7 = 18.",
+          "values": {
+            "x": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "transfer-43",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Solve 2(x + 3) = 18.",
+          "values": {
+            "x": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "transfer-44",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Solve 3x + 1 = x + 9.",
+          "values": {
+            "x": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "transfer-45",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is 12.5% of 240?",
+          "values": {
+            "result": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "transfer-46",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "احسب ٢٠٪ من ٣٥٠",
+          "values": {
+            "result": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "transfer-47",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate mean of 12, 18, 24.",
+          "values": {
+            "result": 18
+          }
+        }
+      ]
+    }
+  ]
+}

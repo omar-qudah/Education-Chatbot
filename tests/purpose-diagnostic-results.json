@@ -1,0 +1,21 @@
+{
+  "fixtureSha256": "9b9bc374fb8d1b296b387f2c1aec3431e3f76abdc6ca2a20b79f82a0e66d787f",
+  "evaluatedAt": "2026-12-02T08:23:55.005Z",
+  "total": 50,
+  "correct": 50,
+  "accuracyPercent": 100,
+  "topic": {
+    "correct": 0,
+    "total": 0
+  },
+  "purpose": {
+    "correct": 0,
+    "total": 0
+  },
+  "context": {
+    "correct": 0,
+    "total": 0
+  },
+  "limitations": "Authored semantic diagnostic questions frozen before topic/purpose implementation. Rubric checks required distinct facts, not only intent labels. No questions/labels are passed to import. Not an external human blind benchmark. Rubric correction: equivalent retrieve/retrieval, lose/loss and rise/rising forms are normalized. Out-of-domain rows are scored by safe rejection, not mandatory refusal wording; the unchanged baseline is rerun with the identical corrected rubric.",
+  "failures": []
+}

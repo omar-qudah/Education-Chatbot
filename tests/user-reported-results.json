@@ -1,0 +1,21 @@
+{
+  "fixtureSha256": "9340655eeabd9b615dfceb9203aa5350463419fac6c06ba4b9aec0ca5b1a1dae",
+  "evaluatedAt": "2026-12-02T08:24:05.341Z",
+  "total": 20,
+  "correct": 20,
+  "accuracyPercent": 100,
+  "topic": {
+    "correct": 0,
+    "total": 0
+  },
+  "purpose": {
+    "correct": 0,
+    "total": 0
+  },
+  "context": {
+    "correct": 0,
+    "total": 0
+  },
+  "limitations": "User-reported manual questions preserved as regression. Requirements come from the user; not a blind benchmark. Required semantic facts and independently computed numeric results are scored, rather than only matching intent names.",
+  "failures": []
+}

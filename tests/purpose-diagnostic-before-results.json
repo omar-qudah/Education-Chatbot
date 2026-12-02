@@ -1,0 +1,1030 @@
+{
+  "fixtureSha256": "9b9bc374fb8d1b296b387f2c1aec3431e3f76abdc6ca2a20b79f82a0e66d787f",
+  "evaluatedAt": "2026-12-02T07:58:44.554Z",
+  "total": 50,
+  "correct": 10,
+  "accuracyPercent": 20,
+  "topic": {
+    "correct": 0,
+    "total": 0
+  },
+  "purpose": {
+    "correct": 0,
+    "total": 0
+  },
+  "context": {
+    "correct": 0,
+    "total": 0
+  },
+  "limitations": "Authored semantic diagnostic questions frozen before topic/purpose implementation. Rubric checks required distinct facts, not only intent labels. No questions/labels are passed to import. Not an external human blind benchmark. Rubric correction: equivalent retrieve/retrieval, lose/loss and rise/rising forms are normalized. Out-of-domain rows are scored by safe rejection, not mandatory refusal wording; the unchanged baseline is rerun with the identical corrected rubric.",
+  "failures": [
+    {
+      "id": "purpose-0",
+      "text": "Why is spaced repetition effective?",
+      "missingFacts": [
+        [
+          "forgetting",
+          "memory",
+          "recall"
+        ],
+        [
+          "interval",
+          "spac",
+          "time"
+        ]
+      ],
+      "actual": {
+        "text": "Why is spaced repetition effective?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 116.2916
+      }
+    },
+    {
+      "id": "purpose-1",
+      "text": "How can I study effectively without rereading all day?",
+      "missingFacts": [
+        [
+          "retrieval",
+          "recall",
+          "test"
+        ],
+        [
+          "spac",
+          "break",
+          "plan"
+        ]
+      ],
+      "actual": {
+        "text": "How can I study effectively without rereading all day?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 126.1189
+      }
+    },
+    {
+      "id": "purpose-2",
+      "text": "How do I expand my English vocabulary?",
+      "missingFacts": [
+        [
+          "context",
+          "sentence"
+        ]
+      ],
+      "actual": {
+        "text": "How do I expand my English vocabulary?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 107.3249
+      }
+    },
+    {
+      "id": "purpose-3",
+      "text": "What are the benefits of active recall?",
+      "missingFacts": [
+        [
+          "memory",
+          "retention"
+        ],
+        [
+          "retrieve",
+          "retrieval",
+          "remember"
+        ]
+      ],
+      "actual": {
+        "text": "What are the benefits of active recall?",
+        "intent": "active recall",
+        "answer": "Practice bringing information to mind without looking at the material, then check and correct your response. Simply rereading is not the same activity.",
+        "method": "weighted-keyword",
+        "confidence": 0.882,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/",
+        "elapsedMs": 97.5774
+      }
+    },
+    {
+      "id": "purpose-5",
+      "text": "What are the disadvantages of cramming?",
+      "missingFacts": [
+        [
+          "forget",
+          "retention",
+          "long term"
+        ],
+        [
+          "stress",
+          "sleep",
+          "short"
+        ]
+      ],
+      "actual": {
+        "text": "What are the disadvantages of cramming?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 52.7112
+      }
+    },
+    {
+      "id": "purpose-6",
+      "text": "What causes procrastination when studying?",
+      "missingFacts": [
+        [
+          "task",
+          "anxiety",
+          "overwhelm"
+        ],
+        [
+          "avoid",
+          "delay",
+          "reward"
+        ]
+      ],
+      "actual": {
+        "text": "What causes procrastination when studying?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 64.0016
+      }
+    },
+    {
+      "id": "purpose-8",
+      "text": "What is a REST API?",
+      "missingFacts": [
+        [
+          "resource"
+        ],
+        [
+          "http",
+          "stateless"
+        ]
+      ],
+      "actual": {
+        "text": "What is a REST API?",
+        "intent": "api",
+        "answer": "A defined interface through which software components interact, specifying available operations and how to use them.",
+        "method": "weighted-keyword",
+        "confidence": 0.832,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://developer.mozilla.org/en-US/docs/Glossary/API",
+        "elapsedMs": 20.0597
+      }
+    },
+    {
+      "id": "purpose-9",
+      "text": "How does a relational database work?",
+      "missingFacts": [
+        [
+          "table"
+        ],
+        [
+          "key",
+          "join",
+          "relation"
+        ]
+      ],
+      "actual": {
+        "text": "How does a relational database work?",
+        "intent": "database",
+        "answer": "An organized collection of data that software can store, retrieve and update. A database management system provides those operations.",
+        "method": "weighted-keyword/guidance",
+        "confidence": 0.827,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+        "elapsedMs": 81.0744
+      }
+    },
+    {
+      "id": "purpose-10",
+      "text": "What are the benefits of database normalization?",
+      "missingFacts": [
+        [
+          "consisten",
+          "anomal"
+        ]
+      ],
+      "actual": {
+        "text": "What are the benefits of database normalization?",
+        "intent": "database normalization",
+        "answer": "Process of structuring a relational database to reduce data redundancy and improve data integrity",
+        "method": "weighted-keyword",
+        "confidence": 0.884,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/introduction-computer-science/pages/8-key-terms",
+        "elapsedMs": 113.7558
+      }
+    },
+    {
+      "id": "purpose-11",
+      "text": "What are the disadvantages of database indexes?",
+      "missingFacts": [
+        [
+          "write",
+          "insert",
+          "update"
+        ],
+        [
+          "space",
+          "storage"
+        ]
+      ],
+      "actual": {
+        "text": "What are the disadvantages of database indexes?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 86.5608
+      }
+    },
+    {
+      "id": "purpose-12",
+      "text": "What causes a deadlock in a database?",
+      "missingFacts": [
+        [
+          "lock"
+        ],
+        [
+          "wait",
+          "cycle"
+        ]
+      ],
+      "actual": {
+        "text": "What causes a deadlock in a database?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 88.5757
+      }
+    },
+    {
+      "id": "purpose-13",
+      "text": "How does DNS resolve a domain name?",
+      "missingFacts": [
+        [
+          "ip",
+          "address"
+        ],
+        [
+          "resolver",
+          "cache",
+          "server"
+        ]
+      ],
+      "actual": {
+        "text": "How does DNS resolve a domain name?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 73.3885
+      }
+    },
+    {
+      "id": "purpose-14",
+      "text": "How does TCP ensure reliable delivery?",
+      "missingFacts": [
+        [
+          "acknowledg"
+        ],
+        [
+          "retransmi",
+          "sequence"
+        ]
+      ],
+      "actual": {
+        "text": "How does TCP ensure reliable delivery?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 100.6259
+      }
+    },
+    {
+      "id": "purpose-15",
+      "text": "What is the difference between TCP and UDP?",
+      "missingFacts": [
+        [
+          "connection"
+        ],
+        [
+          "reliab",
+          "order"
+        ],
+        [
+          "datagram",
+          "overhead"
+        ]
+      ],
+      "actual": {
+        "text": "What is the difference between TCP and UDP?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 88.8907
+      }
+    },
+    {
+      "id": "purpose-16",
+      "text": "Compare Python with Java. Recommend neither, explain tradeoffs.",
+      "missingFacts": [
+        [
+          "python"
+        ],
+        [
+          "java"
+        ],
+        [
+          "dynamic",
+          "static"
+        ],
+        [
+          "jvm",
+          "bytecode"
+        ]
+      ],
+      "actual": {
+        "text": "Compare Python with Java. Recommend neither, explain tradeoffs.",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 146.3414
+      }
+    },
+    {
+      "id": "purpose-17",
+      "text": "How are JavaScript and Java different?",
+      "missingFacts": [
+        [
+          "javascript"
+        ],
+        [
+          "java"
+        ],
+        [
+          "browser",
+          "web"
+        ],
+        [
+          "jvm"
+        ]
+      ],
+      "actual": {
+        "text": "How are JavaScript and Java different?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 95.4654
+      }
+    },
+    {
+      "id": "purpose-18",
+      "text": "Compare a list and a linked list.",
+      "missingFacts": [
+        [
+          "array",
+          "contiguous"
+        ],
+        [
+          "pointer",
+          "node"
+        ],
+        [
+          "access"
+        ]
+      ],
+      "actual": {
+        "text": "Compare a list and a linked list.",
+        "intent": "linked list",
+        "answer": "Data structure that does not necessarily store elements next to each other and instead works by maintaining, for each element, a link to the next element in the list",
+        "method": "weighted-keyword/comparison",
+        "confidence": 0.834,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/introduction-computer-science/pages/3-key-terms",
+        "elapsedMs": 81.3927
+      }
+    },
+    {
+      "id": "purpose-19",
+      "text": "What are the benefits of object oriented programming?",
+      "missingFacts": [
+        [
+          "reuse",
+          "modular"
+        ]
+      ],
+      "actual": {
+        "text": "What are the benefits of object oriented programming?",
+        "intent": "object oriented programming",
+        "answer": "A programming approach that organizes programs around objects combining state and behavior. Common ideas include encapsulation and inheritance.",
+        "method": "weighted-keyword",
+        "confidence": 0.888,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://developer.mozilla.org/en-US/docs/Glossary/OOP",
+        "elapsedMs": 134.0004
+      }
+    },
+    {
+      "id": "purpose-21",
+      "text": "What are the disadvantages of recursion?",
+      "missingFacts": [
+        [
+          "stack"
+        ],
+        [
+          "overhead",
+          "overflow"
+        ]
+      ],
+      "actual": {
+        "text": "What are the disadvantages of recursion?",
+        "intent": "recursion",
+        "answer": "A technique where a function calls itself. A terminating base case is needed to avoid uncontrolled repetition.",
+        "method": "weighted-keyword",
+        "confidence": 0.832,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://developer.mozilla.org/en-US/docs/Glossary/Recursion",
+        "elapsedMs": 95.6534
+      }
+    },
+    {
+      "id": "purpose-22",
+      "text": "Give an example of polymorphism.",
+      "missingFacts": [
+        [
+          "method"
+        ],
+        [
+          "class",
+          "shape",
+          "animal",
+          "implementation"
+        ]
+      ],
+      "actual": {
+        "text": "Give an example of polymorphism.",
+        "intent": "polymorphism",
+        "answer": "Circle and Rectangle can both provide area(), with different formulas behind the same interface.",
+        "method": "weighted-keyword/example",
+        "confidence": 0.832,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects/Object-oriented_programming",
+        "elapsedMs": 64.4395
+      }
+    },
+    {
+      "id": "purpose-24",
+      "text": "Why does photosynthesis need light?",
+      "missingFacts": [
+        [
+          "energy"
+        ],
+        [
+          "chemical",
+          "glucose",
+          "sugar"
+        ]
+      ],
+      "actual": {
+        "text": "Why does photosynthesis need light?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 37.5533
+      }
+    },
+    {
+      "id": "purpose-25",
+      "text": "How does cellular respiration work?",
+      "missingFacts": [
+        [
+          "glucose"
+        ],
+        [
+          "atp",
+          "energy"
+        ],
+        [
+          "oxygen"
+        ]
+      ],
+      "actual": {
+        "text": "How does cellular respiration work?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 82.4947
+      }
+    },
+    {
+      "id": "purpose-26",
+      "text": "Compare mitosis and meiosis.",
+      "missingFacts": [
+        [
+          "two",
+          "2"
+        ],
+        [
+          "four",
+          "4"
+        ],
+        [
+          "chromosom"
+        ]
+      ],
+      "actual": {
+        "text": "Compare mitosis and meiosis.",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 79.1776
+      }
+    },
+    {
+      "id": "purpose-27",
+      "text": "What causes genetic variation?",
+      "missingFacts": [
+        [
+          "mutation"
+        ],
+        [
+          "recombination",
+          "crossing",
+          "sexual"
+        ]
+      ],
+      "actual": {
+        "text": "What causes genetic variation?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 111.8584
+      }
+    },
+    {
+      "id": "purpose-28",
+      "text": "What happens to an animal cell in hypotonic water?",
+      "missingFacts": [
+        [
+          "water"
+        ],
+        [
+          "swell",
+          "burst",
+          "lysis"
+        ]
+      ],
+      "actual": {
+        "text": "What happens to an animal cell in hypotonic water?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 113.1003
+      }
+    },
+    {
+      "id": "purpose-30",
+      "text": "What causes acceleration?",
+      "missingFacts": [
+        [
+          "force"
+        ]
+      ],
+      "actual": {
+        "text": "What causes acceleration?",
+        "intent": "acceleration",
+        "answer": "The rate at which velocity changes",
+        "method": "weighted-keyword",
+        "confidence": 0.832,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/physics/pages/2-key-terms",
+        "elapsedMs": 48.3155
+      }
+    },
+    {
+      "id": "purpose-31",
+      "text": "How does gravity affect falling objects?",
+      "missingFacts": [
+        [
+          "accelerat"
+        ],
+        [
+          "mass",
+          "air",
+          "vacuum"
+        ]
+      ],
+      "actual": {
+        "text": "How does gravity affect falling objects?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 108.7073
+      }
+    },
+    {
+      "id": "purpose-32",
+      "text": "Why does temperature increase during heating?",
+      "missingFacts": [
+        [
+          "kinetic",
+          "particle"
+        ],
+        [
+          "energy"
+        ]
+      ],
+      "actual": {
+        "text": "Why does temperature increase during heating?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 124.5583
+      }
+    },
+    {
+      "id": "purpose-33",
+      "text": "What are the effects of increasing resistance at fixed voltage?",
+      "missingFacts": [
+        [
+          "current"
+        ],
+        [
+          "decrease",
+          "lower",
+          "less"
+        ]
+      ],
+      "actual": {
+        "text": "What are the effects of increasing resistance at fixed voltage?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 164.4222
+      }
+    },
+    {
+      "id": "purpose-34",
+      "text": "Give an example of an exothermic reaction.",
+      "missingFacts": [
+        [
+          "combustion",
+          "burn"
+        ],
+        [
+          "heat",
+          "energy"
+        ]
+      ],
+      "actual": {
+        "text": "Give an example of an exothermic reaction.",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 99.8979
+      }
+    },
+    {
+      "id": "purpose-35",
+      "text": "How can I solve a linear equation?",
+      "missingFacts": [
+        [
+          "both sides",
+          "inverse"
+        ],
+        [
+          "variable",
+          "isolate"
+        ]
+      ],
+      "actual": {
+        "text": "How can I solve a linear equation?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 96.4462
+      }
+    },
+    {
+      "id": "purpose-36",
+      "text": "How do I calculate a percentage of a quantity?",
+      "missingFacts": [
+        [
+          "100"
+        ]
+      ],
+      "actual": {
+        "text": "How do I calculate a percentage of a quantity?",
+        "intent": "calc.percentage",
+        "answer": "What is the percentage? Give a number using the stated unit.",
+        "method": "slot-filling",
+        "confidence": 1,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/college-algebra-2e/pages/1-key-terms",
+        "elapsedMs": 2.1014
+      }
+    },
+    {
+      "id": "purpose-38",
+      "text": "Why does a sample standard deviation use n minus one?",
+      "missingFacts": [
+        [
+          "degree",
+          "bias"
+        ],
+        [
+          "freedom",
+          "estimate"
+        ]
+      ],
+      "actual": {
+        "text": "Why does a sample standard deviation use n minus one?",
+        "intent": "system.clarification",
+        "answer": "Invalid values. Use positive weights, grades within the scale, and bounded finite numbers.",
+        "method": "calculation-validation",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data",
+        "elapsedMs": 1.9957
+      }
+    },
+    {
+      "id": "purpose-39",
+      "text": "How do I choose reliable sources for an assignment?",
+      "missingFacts": [
+        [
+          "author",
+          "authority"
+        ],
+        [
+          "evidence",
+          "date",
+          "citation"
+        ]
+      ],
+      "actual": {
+        "text": "How do I choose reliable sources for an assignment?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 104.8503
+      }
+    },
+    {
+      "id": "purpose-40",
+      "text": "ليش التكرار المتباعد بساعدني أتذكر؟",
+      "missingFacts": [
+        [
+          "ذاكر",
+          "تذكر"
+        ],
+        [
+          "فترات",
+          "مباعد",
+          "نسيان"
+        ]
+      ],
+      "actual": {
+        "text": "ليش التكرار المتباعد بساعدني أتذكر؟",
+        "intent": "system.unknown",
+        "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 93.8946
+      }
+    },
+    {
+      "id": "purpose-41",
+      "text": "كيف أحسن حصيلتي من كلمات الإنجليزي؟",
+      "missingFacts": [
+        [
+          "سياق",
+          "جمل"
+        ],
+        [
+          "راجع",
+          "قراء",
+          "تدرب"
+        ]
+      ],
+      "actual": {
+        "text": "كيف أحسن حصيلتي من كلمات الإنجليزي؟",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 72.5179
+      }
+    },
+    {
+      "id": "purpose-42",
+      "text": "شو فوائد استرجاع المعلومات من الذاكرة؟",
+      "missingFacts": [
+        [
+          "ذاكر",
+          "تذكر"
+        ],
+        [
+          "اختبر",
+          "استرجاع"
+        ]
+      ],
+      "actual": {
+        "text": "شو فوائد استرجاع المعلومات من الذاكرة؟",
+        "intent": "system.unknown",
+        "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 73.7988
+      }
+    },
+    {
+      "id": "purpose-43",
+      "text": "شو الفرق بين TCP و UDP؟",
+      "missingFacts": [
+        [
+          "tcp"
+        ],
+        [
+          "udp"
+        ]
+      ],
+      "actual": {
+        "text": "شو الفرق بين TCP و UDP؟",
+        "intent": "system.unknown",
+        "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 19.2094
+      }
+    },
+    {
+      "id": "purpose-44",
+      "text": "كيف بتشتغل قاعدة البيانات العلائقية؟",
+      "missingFacts": [
+        [
+          "جداول"
+        ],
+        [
+          "مفاتيح",
+          "ربط"
+        ]
+      ],
+      "actual": {
+        "text": "كيف بتشتغل قاعدة البيانات العلائقية؟",
+        "intent": "system.unknown",
+        "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 76.9883
+      }
+    },
+    {
+      "id": "purpose-45",
+      "text": "شو سلبيات فهارس الداتابيس؟",
+      "missingFacts": [
+        [
+          "تخزين",
+          "مساحة"
+        ],
+        [
+          "تحديث",
+          "كتابة",
+          "إدخال"
+        ]
+      ],
+      "actual": {
+        "text": "شو سلبيات فهارس الداتابيس؟",
+        "intent": "system.unknown",
+        "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 55.8236
+      }
+    }
+  ]
+}

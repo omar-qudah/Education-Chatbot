@@ -1,10 +1,12 @@
-# Luma — EducationChatbot
+# Luma — Education Rule-Based Chatbot
 
-Advanced bilingual **rule-based** ASP.NET Core 8 / EF Core / SQL Server chatbot. No LLM, machine learning, embeddings, vector database, paid AI API or runtime internet request. Existing UI, branding, administration and port 5101 are preserved.
+ASP.NET Core 8 + SQL Server. Local-only deterministic topic/purpose routing, native external QA retrieval, sourced bilingual facts, reusable comparisons, dynamic calculators and SQL conversation state. No LLM, ML, embeddings, vector database or external AI API at runtime.
 
-## Run
+**Current delivery:** purpose-v7-2026-12-02. Read [PURPOSE-UPGRADE-REPORT.md](PURPOSE-UPGRADE-REPORT.md) for the actual dataset audit, before/after results, preserved failures and limitations. [UPGRADE-REPORT.md](UPGRADE-REPORT.md) documents the previous upgrade, whose headline regression score was not general semantic accuracy.
 
-Install .NET 8 SDK and SQL Server, open this folder in VS Code and run:
+## Run locally
+
+Install .NET 8 SDK and SQL Server, configure the dedicated EducationChatbotDB connection and admin password hash through ASP.NET User Secrets (EducationChatbot-local-v1), then:
 
 ```powershell
 dotnet restore
@@ -12,63 +14,62 @@ dotnet build
 dotnet run
 ```
 
-Chat: http://localhost:5101 · Admin: http://localhost:5101/admin. The original PC has a private .NET 8 runtime under %LOCALAPPDATA%\Chatbots\dotnet; its launch profile sets DOTNET_ROOT/DOTNET_ROOT_X64. Remove those overrides on a standard .NET 8 installation. The second PC already has a working profile and SQL instance .\SQLEXPRESS2025. Its project is D:\Chatbots\EducationChatbot; see its RUN-ON-THIS-PC.md. SQL data survives restarts; start the application with dotnet run after signing in. No Node.js, SSH, Tailscale or first-PC connection is required to run the installed second-PC app.
+URL: http://localhost:5101; administration: http://localhost:5101/admin. The original machine’s launch profile points at its private .NET 8 runtime; remove DOTNET_ROOT/DOTNET_ROOT_X64 overrides on a standard installation. Never commit credentials, real chat history, keys or database backups.
 
-The dedicated database is EducationChatbotDB. Store ConnectionStrings:Default and Admin:PasswordHash in ASP.NET User Secrets (UserSecretsId EducationChatbot-local-v1). Prefer Windows authentication. The private admin password file is %LOCALAPPDATA%\Chatbots\EducationChatbot\admin-password.txt. Never commit secrets, cookies, real histories or SQL backups. scripts/Reset-AdminPassword.ps1 rotates credentials.
+Second-PC folder: **D:\Chatbots\EducationChatbot**, local SQL instance .\SQLEXPRESS2025. That PC’s private connection/profile are already configured. SQL starts automatically; after signing in after a computer restart, run dotnet run in that folder. If its background instance is already running, use scripts\Stop-Local.ps1 first. No Node, SSH, Tailscale, internet or original-PC connection is needed to run the installed app. Windows itself was not rebooted during verification.
 
-## Knowledge and behavior
+## Knowledge and licensing
 
-472 canonical runtime intents (473 stored intent records), 294 bilingual intents, 770 primary Q&As and **5542 normalized unique questions/alternatives** (2682 English, 2860 Arabic). Sources: 100; keywords: 859; synonyms: 346; rules: 280. Specialist legacy coverage is not fully translated.
+6326 primary Q&As, 4775 alternative rows, 54 structured topics and 424 bilingual purpose/comparison facts. Native external provenance links: 5561. Detailed SQL counts are in tests/purpose-upgrade-summary.json. Dataset questions are grouped by source; these counts are not fabricated distinct intent counts.
 
-Source selection, attribution, licensing and rejected datasets are documented in [UPGRADE-REPORT.md](UPGRADE-REPORT.md), [DATA-LICENSE.md](DATA-LICENSE.md), [ADVANCED-DATA-SOURCES.md](ADVANCED-DATA-SOURCES.md) and Data/comprehensive-provenance.json. Source URLs are stored with answers. Selected external definitions/exercises and original bilingual guidance were curated; no entire unreviewed dataset was blindly loaded.
+SciQ: 3,841 selected records, 3,836 newly added + five reused existing Q&As; CC BY-NC 3.0. ScienceQA: 1,720 text-only English-learning training exercises; CC BY-NC-SA 4.0.
 
-Matching uses Unicode/Arabic normalization, basic stemming, longest-phrase synonyms, exact/phrase/keyword matching, inverse-frequency weighted token coverage/precision, Damerau-Levenshtein typo tolerance, conditional profiles, purpose routing, context qualifiers, ambiguity rejection and multiple-request detection. Matching thresholds are SQL BotSettings matching.minimum (0.78) and matching.margin (0.055). Confidence is a rule score, not a factual probability. Numeric prompts ask only for unrecognized/missing supported slots; unknown/ambiguous questions safely clarify and are recorded for review.
+The original seed, advanced corpus and valid history remain. Native datasets are English; core purpose facts support Arabic and English with Jordanian aliases. Source-specific rights differ from the code license. See [DATA-LICENSE.md](DATA-LICENSE.md), Data/licenses, Data/purpose-provenance.json and Data/previous-integration-audit.json. Restricted/rejected full datasets and source article HTML are not published.
 
-Calculators: arithmetic, percentages, mean, median, weighted average, earned/possible grades, GPA with configured 4/5/100-point scales and letter mappings, population/sample variance and standard deviation, statistical range, circle/rectangle geometry, and ax+b=c. Examples:
+## Data pipeline and schema
 
-- احسب GPA نقاط 4:3 3:3 سلم 4
-- calculate weighted average values 80:2 90:3
-- calculate standard deviation 2 4 6 sample
-- احسب مساحة دائرة نصف القطر 3
-- بدي انظم دراستي → امتحان → 5
+The app initializes dedicated tables without deleting existing data. Original tables and prior RuleDefinitions/PhraseSynonyms/ConversationStates/KnowledgeImports are preserved. New KnowledgeTopics/TopicAnswers separate topic from purpose, with compare.* facts. DatasetRecords link native IDs to Questions/Responses; DatasetAudits retain selection/import counts. AliasesJson stores aliases and a category name; old array aliases remain readable.
 
-Follow up with How does it work?, اعطيني مثال, بالانجليزي, or What about 5%? where applicable. Cancel/reset clears pending context; a clear new topic replaces it. Formulas/slots/decision trees/GPA scales live in SQL RuleDefinitions JSON. Example grading scales are configurable and not an institutional promise. All finance models state assumptions, with no live market data or personal investment selection.
-
-## Import and schema
-
-Original tables: Categories, Intents, Keywords, Questions, AlternativeQuestions, Responses, DataSources, ChatSessions, ChatHistory, UnansweredQuestions and BotSettings. Advanced tables: RuleDefinitions, PhraseSynonyms, ConversationStates, KnowledgeImports. User histories remain private and per-session state is persisted in SQL.
-
-Data/knowledge.json is the original first-run seed; Data/advanced-knowledge.json is the versioned reviewed additive corpus. Existing Q&As/history are retained. New alternatives are normalized/deduplicated; managed rules, synonyms and settings update on a new import version. Existing legacy duplicates are preserved in storage and collapsed for counting/matching. Back up first.
+Data/knowledge.json is the original seed, Data/advanced-knowledge.json the previous additive corpus, and Data/purpose-knowledge.json the current reviewed artifact. Each version applies transactionally once. New Q&As are additive; current managed purpose/alias metadata updates on a new version. Back up the dedicated database first and stop the running app before rebuilding.
 
 ```powershell
-# Optional database-only creation: adjust -S for your local instance.
-sqlcmd -S . -E -C -i scripts/Create-Database.sql
-# Validate/deduplicate a reviewed JSON artifact into a NEW file/version:
-node scripts/prepare-import.mjs reviewed.json prepared.json my-import-v1
-# Stop the active app before a rebuild/import:
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Import-Knowledge.ps1 -File prepared.json
-# Or reapply the shipped corpus; an applied version is skipped:
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Import-Knowledge.ps1
+# Development-only downloads and repeatable filtering; originals remain under ignored .local.
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Download-Datasets.ps1
+# Inspect selection-audit.json, source hashes, original licenses and curated.json.
+# Import a separately reviewed PurposeFile with a NEW version:
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Import-Purpose.ps1 -File reviewed-purpose.json
+# Shipped version / repeat-import check after building:
+dotnet run --no-build -- --ImportOnly true
 ```
 
-The preparation tool validates structure and duplicates, not factual truth or legal rights. Review facts, source URLs, licenses and scope before importing. Preserve original third-party attribution and applicable noncommercial/share-alike terms. No database drop or RESTORE REPLACE is used.
+Downloading/filtering does not prove factual correctness or legal rights; review before future imports. scripts/Create-Database.sql creates only the dedicated named database if missing. The original scripts/Import-Knowledge.ps1 handles the earlier advanced artifact format. There are no runtime downloads.
 
-## Verification
+## Matching and examples
 
-Node.js 20+ is needed only for the development checks (Node 24 used). With the app running:
+Two-level classification identifies the main concept and the requested purpose: definition, explanation, causes, effects, benefits, disadvantages, comparison, how-to, examples, calculation and problem solving. Follow-up is a request type with persisted context. Unsupported purposes/unknown pairs clarify. Longest specific aliases beat parent concepts; a gated lexical QA index supports normalized/unseen wording. Shared verified dimensions let comparisons reuse concept facts without storing every pair. Knowledge caching is invalidated after admin changes; selected categories and session ownership remain enforced.
+
+- What is a REST API?
+- How does a relational database work?
+- What is the difference between Java and C#?
+- How can I improve my English vocabulary?
+- Solve the equation 3x + 9 = 24.
+- What is 15% of 850?
+- كيف أجهز للامتحان؟
+
+## Tests
+
+Node.js is needed for development checks only. With the app running:
 
 ```powershell
 node scripts/smoke.mjs
-node scripts/evaluate.mjs
-$env:CHATBOT_FIXTURE='/tests/challenge.json'
-$env:CHATBOT_REPORT='challenge.json'
-node scripts/evaluate.mjs
-$env:CHATBOT_FIXTURE='/tests/safety.json'
-$env:CHATBOT_REPORT='safety.json'
-node scripts/evaluate.mjs
+node scripts/evaluate-purpose.mjs .
+$env:CHATBOT_FIXTURE='/tests/user-reported.json'
+node scripts/evaluate-purpose.mjs .
+$env:CHATBOT_FIXTURE='/tests/purpose-transfer.json'
+node scripts/evaluate-purpose.mjs .
+Remove-Item Env:CHATBOT_FIXTURE
+node scripts/evaluate.mjs .
 node scripts/audit-knowledge.mjs
 ```
 
-Baseline 71.01% → comprehensive regression 100% (307/307); 388 total turns across 352 distinct questions, with all supported calculation value checks passing. First-pass additional results (94.29%) are preserved before challenge-based fixes. These are authored regression/one-pass samples, not an externally human-graded blind benchmark. Tests never send expected labels or values to runtime matching. See tests/*-results.json, tests/upgrade-summary.json and [UPGRADE-REPORT.md](UPGRADE-REPORT.md) for scoring, actual timings and remaining limits.
-
-The public smoke test verifies CRUD, immediate knowledge edits, source attribution, session ownership, authentication, foreign-origin rejection, unknown review and cleanup of only its temporary records. Protected admin APIs also expose /rules, /synonyms and /knowledge-metrics. Existing administration and source attribution remain functional.
+Current semantic diagnostic 50/50; user regressions 20/20; transfer final 52/52; first transfer 44/52; legacy raw label compatibility 302/307 with supported numeric checks at 100%. These are authored samples; final transfer is regression and no universal accuracy claim is made. See tests/*-results.json and PURPOSE-UPGRADE-REPORT.md. Private raw output is ignored under TestResults.

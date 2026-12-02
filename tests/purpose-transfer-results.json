@@ -1,0 +1,21 @@
+{
+  "fixtureSha256": "cb9f133b98eb65474430b43a0affce8e4172ad6b75372ed02e2fc5168be75a35",
+  "evaluatedAt": "2026-12-02T08:24:12.130Z",
+  "total": 52,
+  "correct": 52,
+  "accuracyPercent": 100,
+  "topic": {
+    "correct": 35,
+    "total": 35
+  },
+  "purpose": {
+    "correct": 43,
+    "total": 43
+  },
+  "context": {
+    "correct": 3,
+    "total": 3
+  },
+  "limitations": "Authored transfer sample, prepared separately from corpus and user regressions before its first execution. Uses explicit topic/purpose metadata, semantic anchors, context and independent numeric oracles. First-pass report is preserved; any subsequent diagnosis makes later runs regression. Not independent human semantic grading.",
+  "failures": []
+}

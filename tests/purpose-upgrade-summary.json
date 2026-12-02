@@ -1,0 +1,99 @@
+{
+  "version": "purpose-v7-2026-12-02",
+  "artifactSha256": "6ecfbc458859871c45b0e549fe999f6da5a26d5cfaea2a19b4488da6e90f07d9",
+  "verifiedAt": "2026-12-02T08:31:04.487Z",
+  "sourceCounts": {
+    "Questions": 6326,
+    "AlternativeQuestions": 4775,
+    "Responses": 6326,
+    "DataSources": 128,
+    "Keywords": 859,
+    "Categories": 13,
+    "Intents": 475,
+    "KnowledgeTopics": 54,
+    "TopicAnswers": 424,
+    "DatasetRecords": 5561,
+    "RuleDefinitions": 280,
+    "PhraseSynonyms": 346
+  },
+  "addedPrimaryQAs": 5556,
+  "originalRowsPreservedIncludingSettings": 7816,
+  "configuredThresholdsUnchanged": true,
+  "comparison": "Shared verified dimensions; two named concepts; no stored pair needed",
+  "datasets": [
+    {
+      "name": "SciQ",
+      "dataset": "SciQ",
+      "license": "CC BY-NC 3.0",
+      "url": "https://huggingface.co/datasets/allenai/sciq",
+      "originalRecords": {
+        "train": 11679,
+        "validation": 1000,
+        "test": 1000,
+        "total": 13679
+      },
+      "processedSplit": "train",
+      "processedRecords": 11679,
+      "accepted": 3841,
+      "rejected": {
+        "missing_visual_or_external_context": 4252,
+        "missing_or_short_support": 2465,
+        "broken_formula_or_incomplete_support": 487,
+        "length": 13,
+        "answer_not_explicitly_supported": 416,
+        "ambiguous_or_markup": 152,
+        "overgeneralization_or_safety": 41,
+        "duplicate_question": 12
+      },
+      "rejectedTotal": 7838,
+      "validationTestImported": false,
+      "quality": "Automated support/length/context/scope filters plus stratified manual spot review; not a claim of record-by-record expert validation. Answers preserve original evidence. No distractors imported."
+    },
+    {
+      "name": "ScienceQA",
+      "dataset": "ScienceQA",
+      "url": "https://github.com/lupantech/ScienceQA",
+      "license": "CC BY-NC-SA 4.0",
+      "originalRecords": 21208,
+      "accepted": 1720,
+      "rejected": {
+        "requires_image": 6218,
+        "reserved_other_split": 8482,
+        "scope_select_english_learning": 3401,
+        "context_length_duplicate_or_missing_explanation": 1387
+      },
+      "rejectedTotal": 19488,
+      "quality": "Text-only training split, English-learning exercises with supplied context/options and original worked explanations. All images excluded. Validation/test never imported."
+    }
+  ],
+  "evaluation": {
+    "diagnosticBefore": 20,
+    "diagnosticAfter": 100,
+    "userBefore": 15,
+    "userAfter": 100,
+    "firstTransfer": 84.61538461538461,
+    "finalTransfer": 100,
+    "legacyLabelCompatibility": 98.37,
+    "legacySupportedCalculationAccuracy": 100,
+    "newSemanticTurns": 122,
+    "oldRegressionTurns": 307
+  },
+  "publicHttp": {
+    "sampleCount": 18,
+    "averageMs": 268.8462333333334,
+    "medianMs": 153.60220000000027,
+    "p95Ms": 2373.6349,
+    "scope": "Sequential public /api/chat HTTP requests including SQL graph loading, matching, context and history persistence; local test runner. First request included.",
+    "measuredAt": "2026-12-02T08:30:35.727Z",
+    "allRequestsSucceeded": true
+  },
+  "limits": [
+    "Authored semantic rubrics, not independent human grading.",
+    "Final diagnostic/transfer runs are regression after general fixes; first-pass transfer evidence preserved.",
+    "Native QA integrity checks are drawn from imports and are not independent accuracy tests.",
+    "Native external datasets are English; core structured purpose answers are bilingual.",
+    "Finite topic/purpose facts and conservative lexical QA retrieval; arbitrary reasoning and every paraphrase are unsupported.",
+    "Some legacy requests intentionally clarify rather than returning a definition for an unsupported purpose.",
+    "No OS reboot was performed; app restarts and SQL context persistence were tested."
+  ]
+}

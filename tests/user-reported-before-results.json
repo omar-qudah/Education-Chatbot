@@ -1,0 +1,428 @@
+{
+  "fixtureSha256": "9340655eeabd9b615dfceb9203aa5350463419fac6c06ba4b9aec0ca5b1a1dae",
+  "evaluatedAt": "2026-12-02T07:58:47.528Z",
+  "total": 20,
+  "correct": 3,
+  "accuracyPercent": 15,
+  "topic": {
+    "correct": 0,
+    "total": 0
+  },
+  "purpose": {
+    "correct": 0,
+    "total": 0
+  },
+  "context": {
+    "correct": 0,
+    "total": 0
+  },
+  "limitations": "User-reported manual questions preserved as regression. Requirements come from the user; not a blind benchmark. Required semantic facts and independently computed numeric results are scored, rather than only matching intent names.",
+  "failures": [
+    {
+      "id": "manual-0",
+      "text": "How can I study more effectively?",
+      "missingFacts": [
+        [
+          "retriev",
+          "recall"
+        ],
+        [
+          "spac",
+          "later days"
+        ],
+        [
+          "practice"
+        ]
+      ],
+      "actual": {
+        "text": "How can I study more effectively?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 66.693
+      }
+    },
+    {
+      "id": "manual-1",
+      "text": "What is the best way to prepare for exams?",
+      "missingFacts": [
+        [
+          "sleep"
+        ]
+      ],
+      "actual": {
+        "text": "What is the best way to prepare for exams?",
+        "intent": "exam preparation",
+        "answer": "Start ahead of the exam, identify the topics being assessed, and practice recalling ideas and solving problems. Check mistakes and adjust your plan.",
+        "method": "conditional-intent",
+        "confidence": 0.96,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://lsc.cornell.edu/how-to-study/studying-for-and-taking-exams/",
+        "elapsedMs": 71.9291
+      }
+    },
+    {
+      "id": "manual-2",
+      "text": "How can I improve my English vocabulary?",
+      "missingFacts": [
+        [
+          "context",
+          "sentence"
+        ]
+      ],
+      "actual": {
+        "text": "How can I improve my English vocabulary?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 109.2195
+      }
+    },
+    {
+      "id": "manual-3",
+      "text": "What is active recall?",
+      "missingFacts": [
+        [
+          "memory"
+        ]
+      ],
+      "actual": {
+        "text": "What is active recall?",
+        "intent": "active recall",
+        "answer": "Practice bringing information to mind without looking at the material, then check and correct your response. Simply rereading is not the same activity.",
+        "method": "exact-or-synonym",
+        "confidence": 1,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/",
+        "elapsedMs": 77.7338
+      }
+    },
+    {
+      "id": "manual-4",
+      "text": "What is spaced repetition?",
+      "missingFacts": [
+        [
+          "session",
+          "interval"
+        ]
+      ],
+      "actual": {
+        "text": "What is spaced repetition?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 89.8228
+      }
+    },
+    {
+      "id": "manual-5",
+      "text": "How can I improve my time management skills?",
+      "missingFacts": [
+        [
+          "priorit"
+        ],
+        [
+          "schedule",
+          "plan"
+        ]
+      ],
+      "actual": {
+        "text": "How can I improve my time management skills?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 100.5115
+      }
+    },
+    {
+      "id": "manual-6",
+      "text": "What is the difference between Java and C#?",
+      "missingFacts": [
+        [
+          "java"
+        ],
+        [
+          "jvm"
+        ],
+        [
+          "net"
+        ]
+      ],
+      "actual": {
+        "text": "What is the difference between Java and C#?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 88.3751
+      }
+    },
+    {
+      "id": "manual-8",
+      "text": "What is the difference between abstraction and encapsulation?",
+      "missingFacts": [
+        [
+          "interface"
+        ],
+        [
+          "state",
+          "representation"
+        ],
+        [
+          "access",
+          "private"
+        ]
+      ],
+      "actual": {
+        "text": "What is the difference between abstraction and encapsulation?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 120.8484
+      }
+    },
+    {
+      "id": "manual-9",
+      "text": "How does a relational database work?",
+      "missingFacts": [
+        [
+          "table"
+        ],
+        [
+          "key",
+          "join"
+        ],
+        [
+          "transaction"
+        ]
+      ],
+      "actual": {
+        "text": "How does a relational database work?",
+        "intent": "database",
+        "answer": "An organized collection of data that software can store, retrieve and update. A database management system provides those operations.",
+        "method": "weighted-keyword/guidance",
+        "confidence": 0.827,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+        "elapsedMs": 76.7492
+      }
+    },
+    {
+      "id": "manual-10",
+      "text": "What is the difference between SQL and NoSQL?",
+      "missingFacts": [
+        [
+          "relational"
+        ],
+        [
+          "document",
+          "key value",
+          "graph"
+        ],
+        [
+          "schema",
+          "constraint"
+        ]
+      ],
+      "actual": {
+        "text": "What is the difference between SQL and NoSQL?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 94.8728
+      }
+    },
+    {
+      "id": "manual-11",
+      "text": "What is a REST API?",
+      "missingFacts": [
+        [
+          "resource"
+        ],
+        [
+          "stateless"
+        ],
+        [
+          "http"
+        ]
+      ],
+      "actual": {
+        "text": "What is a REST API?",
+        "intent": "api",
+        "answer": "A defined interface through which software components interact, specifying available operations and how to use them.",
+        "method": "weighted-keyword",
+        "confidence": 0.832,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://developer.mozilla.org/en-US/docs/Glossary/API",
+        "elapsedMs": 19.9013
+      }
+    },
+    {
+      "id": "manual-12",
+      "text": "What is the difference between TCP and UDP?",
+      "missingFacts": [
+        [
+          "connection"
+        ],
+        [
+          "reliab"
+        ],
+        [
+          "datagram"
+        ]
+      ],
+      "actual": {
+        "text": "What is the difference between TCP and UDP?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 85.3439
+      }
+    },
+    {
+      "id": "manual-13",
+      "text": "How does photosynthesis work?",
+      "missingFacts": [
+        [
+          "light"
+        ],
+        [
+          "atp"
+        ],
+        [
+          "carbon dioxide"
+        ]
+      ],
+      "actual": {
+        "text": "How does photosynthesis work?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 22.1511
+      }
+    },
+    {
+      "id": "manual-14",
+      "text": "What is the difference between mass and weight?",
+      "missingFacts": [
+        [
+          "kilogram"
+        ],
+        [
+          "newton"
+        ],
+        [
+          "gravitat"
+        ]
+      ],
+      "actual": {
+        "text": "What is the difference between mass and weight?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 120.8432
+      }
+    },
+    {
+      "id": "manual-16",
+      "text": "Solve the equation 3x + 9 = 24.",
+      "missingFacts": [],
+      "actual": {
+        "text": "Solve the equation 3x + 9 = 24.",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 68.2694
+      }
+    },
+    {
+      "id": "manual-17",
+      "text": "What is 15% of 850?",
+      "missingFacts": [],
+      "actual": {
+        "text": "What is 15% of 850?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 10.4853
+      }
+    },
+    {
+      "id": "manual-19",
+      "text": "What is the difference between artificial intelligence and machine learning?",
+      "missingFacts": [
+        [
+          "subset"
+        ],
+        [
+          "rule"
+        ],
+        [
+          "data"
+        ]
+      ],
+      "actual": {
+        "text": "What is the difference between artificial intelligence and machine learning?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 216.8763
+      }
+    }
+  ]
+}

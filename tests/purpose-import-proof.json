@@ -1,0 +1,223 @@
+{
+  "verifiedAt": "2026-12-02T08:25:13.186Z",
+  "metrics": {
+    "runtimeCanonicalIntents": 472,
+    "intents": 475,
+    "bilingualIntents": 294,
+    "expressions": [
+      {
+        "language": "en",
+        "questions": 6029,
+        "unique": 8238
+      },
+      {
+        "language": "ar",
+        "questions": 297,
+        "unique": 2860
+      }
+    ],
+    "rules": 280,
+    "synonyms": 346,
+    "imports": [
+      {
+        "version": "advanced-v1-2026-12-02",
+        "appliedAt": "2026-12-01T22:57:15.7650661",
+        "addedQuestions": 156,
+        "addedAlternatives": 2260
+      },
+      {
+        "version": "advanced-v2-2026-12-02",
+        "appliedAt": "2026-12-01T23:02:48.5698909",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "advanced-v3-2026-12-02",
+        "appliedAt": "2026-12-01T23:11:14.8600857",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "advanced-v4-2026-12-02",
+        "appliedAt": "2026-12-01T23:12:58.8354593",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "advanced-v5-2026-12-02",
+        "appliedAt": "2026-12-01T23:14:48.1310513",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v1-2026-12-02",
+        "appliedAt": "2026-12-02T00:07:39.2422735",
+        "addedQuestions": 196,
+        "addedAlternatives": 1205
+      },
+      {
+        "version": "comprehensive-v2-2026-12-02",
+        "appliedAt": "2026-12-02T00:12:51.0286247",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v3-2026-12-02",
+        "appliedAt": "2026-12-02T00:17:57.6189974",
+        "addedQuestions": 1,
+        "addedAlternatives": 4
+      },
+      {
+        "version": "comprehensive-v4-2026-12-02",
+        "appliedAt": "2026-12-02T00:23:07.2975407",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v5-2026-12-02",
+        "appliedAt": "2026-12-02T00:24:46.3755574",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v6-2026-12-02",
+        "appliedAt": "2026-12-02T00:32:42.1467684",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v7-2026-12-02",
+        "appliedAt": "2026-12-02T01:11:07.7884776",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v8-2026-12-02",
+        "appliedAt": "2026-12-02T01:19:39.4387561",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v9-2026-12-02",
+        "appliedAt": "2026-12-02T01:27:41.3431906",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v1-2026-12-02",
+        "appliedAt": "2026-12-02T07:21:27.8439598",
+        "addedQuestions": 5556,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v2-2026-12-02",
+        "appliedAt": "2026-12-02T07:28:44.1538475",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v3-2026-12-02",
+        "appliedAt": "2026-12-02T07:42:29.1582906",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v4-2026-12-02",
+        "appliedAt": "2026-12-02T07:48:06.3751121",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v5-2026-12-02",
+        "appliedAt": "2026-12-02T07:53:10.0466",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v6-2026-12-02",
+        "appliedAt": "2026-12-02T07:58:43.2715117",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v7-2026-12-02",
+        "appliedAt": "2026-12-02T08:06:02.1028973",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      }
+    ]
+  },
+  "audit": {
+    "datasets": [
+      {
+        "key": "purpose-v1-2026-12-02/ScienceQA",
+        "json": "{\"dataset\":\"ScienceQA\",\"source\":{\"dataset\":\"ScienceQA\",\"url\":\"https://github.com/lupantech/ScienceQA\",\"license\":\"CC BY-NC-SA 4.0\",\"originalRecords\":21208,\"accepted\":1720,\"rejected\":{\"requires_image\":6218,\"reserved_other_split\":8482,\"scope_select_english_learning\":3401,\"context_length_duplicate_or_missing_explanation\":1387},\"rejectedTotal\":19488,\"quality\":\"Text-only training split, English-learning exercises with supplied context/options and original worked explanations. All images excluded. Validation/test never imported.\"},\"insertedQuestions\":1720,\"linkedExistingQuestions\":0,\"records\":1720,\"importedAt\":\"2026-12-02T07:21:27.8432864Z\"}"
+      },
+      {
+        "key": "purpose-v1-2026-12-02/SciQ",
+        "json": "{\"dataset\":\"SciQ\",\"source\":{\"dataset\":\"SciQ\",\"license\":\"CC BY-NC 3.0\",\"url\":\"https://huggingface.co/datasets/allenai/sciq\",\"originalRecords\":{\"train\":11679,\"validation\":1000,\"test\":1000,\"total\":13679},\"processedSplit\":\"train\",\"processedRecords\":11679,\"accepted\":3841,\"rejected\":{\"missing_visual_or_external_context\":4252,\"missing_or_short_support\":2465,\"broken_formula_or_incomplete_support\":487,\"length\":13,\"answer_not_explicitly_supported\":416,\"ambiguous_or_markup\":152,\"overgeneralization_or_safety\":41,\"duplicate_question\":12},\"rejectedTotal\":7838,\"validationTestImported\":false,\"quality\":\"Automated support/length/context/scope filters plus stratified manual spot review; not a claim of record-by-record expert validation. Answers preserve original evidence. No distractors imported.\"},\"insertedQuestions\":3836,\"linkedExistingQuestions\":5,\"records\":3841,\"importedAt\":\"2026-12-02T07:21:26.6072241Z\"}"
+      },
+      {
+        "key": "purpose-v2-2026-12-02/ScienceQA",
+        "json": "{\"dataset\":\"ScienceQA\",\"source\":{\"dataset\":\"ScienceQA\",\"url\":\"https://github.com/lupantech/ScienceQA\",\"license\":\"CC BY-NC-SA 4.0\",\"originalRecords\":21208,\"accepted\":1720,\"rejected\":{\"requires_image\":6218,\"reserved_other_split\":8482,\"scope_select_english_learning\":3401,\"context_length_duplicate_or_missing_explanation\":1387},\"rejectedTotal\":19488,\"quality\":\"Text-only training split, English-learning exercises with supplied context/options and original worked explanations. All images excluded. Validation/test never imported.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":1720,\"importedAt\":\"2026-12-02T07:28:44.1530775Z\"}"
+      },
+      {
+        "key": "purpose-v2-2026-12-02/SciQ",
+        "json": "{\"dataset\":\"SciQ\",\"source\":{\"dataset\":\"SciQ\",\"license\":\"CC BY-NC 3.0\",\"url\":\"https://huggingface.co/datasets/allenai/sciq\",\"originalRecords\":{\"train\":11679,\"validation\":1000,\"test\":1000,\"total\":13679},\"processedSplit\":\"train\",\"processedRecords\":11679,\"accepted\":3841,\"rejected\":{\"missing_visual_or_external_context\":4252,\"missing_or_short_support\":2465,\"broken_formula_or_incomplete_support\":487,\"length\":13,\"answer_not_explicitly_supported\":416,\"ambiguous_or_markup\":152,\"overgeneralization_or_safety\":41,\"duplicate_question\":12},\"rejectedTotal\":7838,\"validationTestImported\":false,\"quality\":\"Automated support/length/context/scope filters plus stratified manual spot review; not a claim of record-by-record expert validation. Answers preserve original evidence. No distractors imported.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":3841,\"importedAt\":\"2026-12-02T07:28:44.0982196Z\"}"
+      },
+      {
+        "key": "purpose-v3-2026-12-02/ScienceQA",
+        "json": "{\"dataset\":\"ScienceQA\",\"source\":{\"dataset\":\"ScienceQA\",\"url\":\"https://github.com/lupantech/ScienceQA\",\"license\":\"CC BY-NC-SA 4.0\",\"originalRecords\":21208,\"accepted\":1720,\"rejected\":{\"requires_image\":6218,\"reserved_other_split\":8482,\"scope_select_english_learning\":3401,\"context_length_duplicate_or_missing_explanation\":1387},\"rejectedTotal\":19488,\"quality\":\"Text-only training split, English-learning exercises with supplied context/options and original worked explanations. All images excluded. Validation/test never imported.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":1720,\"importedAt\":\"2026-12-02T07:42:29.155196Z\"}"
+      },
+      {
+        "key": "purpose-v3-2026-12-02/SciQ",
+        "json": "{\"dataset\":\"SciQ\",\"source\":{\"dataset\":\"SciQ\",\"license\":\"CC BY-NC 3.0\",\"url\":\"https://huggingface.co/datasets/allenai/sciq\",\"originalRecords\":{\"train\":11679,\"validation\":1000,\"test\":1000,\"total\":13679},\"processedSplit\":\"train\",\"processedRecords\":11679,\"accepted\":3841,\"rejected\":{\"missing_visual_or_external_context\":4252,\"missing_or_short_support\":2465,\"broken_formula_or_incomplete_support\":487,\"length\":13,\"answer_not_explicitly_supported\":416,\"ambiguous_or_markup\":152,\"overgeneralization_or_safety\":41,\"duplicate_question\":12},\"rejectedTotal\":7838,\"validationTestImported\":false,\"quality\":\"Automated support/length/context/scope filters plus stratified manual spot review; not a claim of record-by-record expert validation. Answers preserve original evidence. No distractors imported.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":3841,\"importedAt\":\"2026-12-02T07:42:29.1103426Z\"}"
+      },
+      {
+        "key": "purpose-v4-2026-12-02/ScienceQA",
+        "json": "{\"dataset\":\"ScienceQA\",\"source\":{\"dataset\":\"ScienceQA\",\"url\":\"https://github.com/lupantech/ScienceQA\",\"license\":\"CC BY-NC-SA 4.0\",\"originalRecords\":21208,\"accepted\":1720,\"rejected\":{\"requires_image\":6218,\"reserved_other_split\":8482,\"scope_select_english_learning\":3401,\"context_length_duplicate_or_missing_explanation\":1387},\"rejectedTotal\":19488,\"quality\":\"Text-only training split, English-learning exercises with supplied context/options and original worked explanations. All images excluded. Validation/test never imported.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":1720,\"importedAt\":\"2026-12-02T07:48:06.3739868Z\"}"
+      },
+      {
+        "key": "purpose-v4-2026-12-02/SciQ",
+        "json": "{\"dataset\":\"SciQ\",\"source\":{\"dataset\":\"SciQ\",\"license\":\"CC BY-NC 3.0\",\"url\":\"https://huggingface.co/datasets/allenai/sciq\",\"originalRecords\":{\"train\":11679,\"validation\":1000,\"test\":1000,\"total\":13679},\"processedSplit\":\"train\",\"processedRecords\":11679,\"accepted\":3841,\"rejected\":{\"missing_visual_or_external_context\":4252,\"missing_or_short_support\":2465,\"broken_formula_or_incomplete_support\":487,\"length\":13,\"answer_not_explicitly_supported\":416,\"ambiguous_or_markup\":152,\"overgeneralization_or_safety\":41,\"duplicate_question\":12},\"rejectedTotal\":7838,\"validationTestImported\":false,\"quality\":\"Automated support/length/context/scope filters plus stratified manual spot review; not a claim of record-by-record expert validation. Answers preserve original evidence. No distractors imported.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":3841,\"importedAt\":\"2026-12-02T07:48:06.3158124Z\"}"
+      },
+      {
+        "key": "purpose-v5-2026-12-02/ScienceQA",
+        "json": "{\"dataset\":\"ScienceQA\",\"source\":{\"dataset\":\"ScienceQA\",\"url\":\"https://github.com/lupantech/ScienceQA\",\"license\":\"CC BY-NC-SA 4.0\",\"originalRecords\":21208,\"accepted\":1720,\"rejected\":{\"requires_image\":6218,\"reserved_other_split\":8482,\"scope_select_english_learning\":3401,\"context_length_duplicate_or_missing_explanation\":1387},\"rejectedTotal\":19488,\"quality\":\"Text-only training split, English-learning exercises with supplied context/options and original worked explanations. All images excluded. Validation/test never imported.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":1720,\"importedAt\":\"2026-12-02T07:53:10.0455536Z\"}"
+      },
+      {
+        "key": "purpose-v5-2026-12-02/SciQ",
+        "json": "{\"dataset\":\"SciQ\",\"source\":{\"dataset\":\"SciQ\",\"license\":\"CC BY-NC 3.0\",\"url\":\"https://huggingface.co/datasets/allenai/sciq\",\"originalRecords\":{\"train\":11679,\"validation\":1000,\"test\":1000,\"total\":13679},\"processedSplit\":\"train\",\"processedRecords\":11679,\"accepted\":3841,\"rejected\":{\"missing_visual_or_external_context\":4252,\"missing_or_short_support\":2465,\"broken_formula_or_incomplete_support\":487,\"length\":13,\"answer_not_explicitly_supported\":416,\"ambiguous_or_markup\":152,\"overgeneralization_or_safety\":41,\"duplicate_question\":12},\"rejectedTotal\":7838,\"validationTestImported\":false,\"quality\":\"Automated support/length/context/scope filters plus stratified manual spot review; not a claim of record-by-record expert validation. Answers preserve original evidence. No distractors imported.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":3841,\"importedAt\":\"2026-12-02T07:53:09.9781088Z\"}"
+      },
+      {
+        "key": "purpose-v6-2026-12-02/ScienceQA",
+        "json": "{\"dataset\":\"ScienceQA\",\"source\":{\"dataset\":\"ScienceQA\",\"url\":\"https://github.com/lupantech/ScienceQA\",\"license\":\"CC BY-NC-SA 4.0\",\"originalRecords\":21208,\"accepted\":1720,\"rejected\":{\"requires_image\":6218,\"reserved_other_split\":8482,\"scope_select_english_learning\":3401,\"context_length_duplicate_or_missing_explanation\":1387},\"rejectedTotal\":19488,\"quality\":\"Text-only training split, English-learning exercises with supplied context/options and original worked explanations. All images excluded. Validation/test never imported.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":1720,\"importedAt\":\"2026-12-02T07:58:43.2707169Z\"}"
+      },
+      {
+        "key": "purpose-v6-2026-12-02/SciQ",
+        "json": "{\"dataset\":\"SciQ\",\"source\":{\"dataset\":\"SciQ\",\"license\":\"CC BY-NC 3.0\",\"url\":\"https://huggingface.co/datasets/allenai/sciq\",\"originalRecords\":{\"train\":11679,\"validation\":1000,\"test\":1000,\"total\":13679},\"processedSplit\":\"train\",\"processedRecords\":11679,\"accepted\":3841,\"rejected\":{\"missing_visual_or_external_context\":4252,\"missing_or_short_support\":2465,\"broken_formula_or_incomplete_support\":487,\"length\":13,\"answer_not_explicitly_supported\":416,\"ambiguous_or_markup\":152,\"overgeneralization_or_safety\":41,\"duplicate_question\":12},\"rejectedTotal\":7838,\"validationTestImported\":false,\"quality\":\"Automated support/length/context/scope filters plus stratified manual spot review; not a claim of record-by-record expert validation. Answers preserve original evidence. No distractors imported.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":3841,\"importedAt\":\"2026-12-02T07:58:43.2310105Z\"}"
+      },
+      {
+        "key": "purpose-v7-2026-12-02/ScienceQA",
+        "json": "{\"dataset\":\"ScienceQA\",\"source\":{\"dataset\":\"ScienceQA\",\"url\":\"https://github.com/lupantech/ScienceQA\",\"license\":\"CC BY-NC-SA 4.0\",\"originalRecords\":21208,\"accepted\":1720,\"rejected\":{\"requires_image\":6218,\"reserved_other_split\":8482,\"scope_select_english_learning\":3401,\"context_length_duplicate_or_missing_explanation\":1387},\"rejectedTotal\":19488,\"quality\":\"Text-only training split, English-learning exercises with supplied context/options and original worked explanations. All images excluded. Validation/test never imported.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":1720,\"importedAt\":\"2026-12-02T08:06:02.1018416Z\"}"
+      },
+      {
+        "key": "purpose-v7-2026-12-02/SciQ",
+        "json": "{\"dataset\":\"SciQ\",\"source\":{\"dataset\":\"SciQ\",\"license\":\"CC BY-NC 3.0\",\"url\":\"https://huggingface.co/datasets/allenai/sciq\",\"originalRecords\":{\"train\":11679,\"validation\":1000,\"test\":1000,\"total\":13679},\"processedSplit\":\"train\",\"processedRecords\":11679,\"accepted\":3841,\"rejected\":{\"missing_visual_or_external_context\":4252,\"missing_or_short_support\":2465,\"broken_formula_or_incomplete_support\":487,\"length\":13,\"answer_not_explicitly_supported\":416,\"ambiguous_or_markup\":152,\"overgeneralization_or_safety\":41,\"duplicate_question\":12},\"rejectedTotal\":7838,\"validationTestImported\":false,\"quality\":\"Automated support/length/context/scope filters plus stratified manual spot review; not a claim of record-by-record expert validation. Answers preserve original evidence. No distractors imported.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":3841,\"importedAt\":\"2026-12-02T08:06:02.0585547Z\"}"
+      }
+    ],
+    "externalRecords": 5561,
+    "topics": 54,
+    "purposeAnswers": 424
+  },
+  "nativeImportIntegrity": {
+    "correct": 40,
+    "total": 40
+  },
+  "unstoredWrapperRetrieval": {
+    "correct": 20,
+    "total": 20
+  },
+  "failures": [],
+  "scope": "Import/retrieval integrity check derived from source records, not an independent answer-accuracy benchmark. Wrappers are absent from seed questions; they test wording tolerance without expected labels being sent to the engine."
+}

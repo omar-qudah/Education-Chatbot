@@ -64,3 +64,9 @@ Sources were retrieved and verified on 2026-12-01. Rates, prices and regulatory 
 - [UW Registrar GPA reference](https://www.washington.edu/students/gencat/front/Grading_Sys.html), [Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices), [British Council grammar](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-continuous): linked primary references for original concise summaries; their articles are not redistributed.
 
 The checked-in corpus is a collection of separately attributed materials, not a blanket MIT dataset. Original concise summaries do not relicense linked articles. Source-specific noncommercial/share-alike conditions remain applicable. Rejected candidates and full scraped HTML/CSV files are not redistributed. See Data/comprehensive-provenance.json for exact source URLs and review decisions.
+
+## Topic and purpose upgrade data
+
+SciQ selected question/answer/support records: Welbl, Liu and Gardner / AllenAI, CC BY-NC 3.0, https://huggingface.co/datasets/allenai/sciq. ScienceQA selected text-only training exercises/solutions: Pan Lu et al., CC BY-NC-SA 4.0; https://github.com/lupantech/ScienceQA/blob/main/LICENSE-DATA. See Data/licenses for notices. Images and validation/test material are excluded. These noncommercial/share-alike conditions remain on the data regardless of the code license.
+
+Native provenance, downloaded file hashes, original/accepted/rejected counts and source checks are in Data/purpose-provenance.json. New bilingual topic/purpose/comparison facts are original concise summaries grounded in linked primary sources; full source articles are not republished. No blanket license is asserted over all linked material. Rejected Kaggle, FinGuide, FinQA-30K and Arabic QnA candidates are not redistributed. The downloader and curator are development tools; runtime uses local SQL only.

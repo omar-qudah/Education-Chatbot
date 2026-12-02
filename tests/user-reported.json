@@ -1,0 +1,382 @@
+{
+  "description": "User-reported manual questions preserved as regression. Requirements come from the user; not a blind benchmark. Required semantic facts and independently computed numeric results are scored, rather than only matching intent names.",
+  "scenarios": [
+    {
+      "id": "manual-0",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I study more effectively?",
+          "facts": [
+            [
+              "retriev",
+              "recall"
+            ],
+            [
+              "spac",
+              "later days"
+            ],
+            [
+              "practice"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-1",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the best way to prepare for exams?",
+          "facts": [
+            [
+              "schedule",
+              "plan"
+            ],
+            [
+              "practice"
+            ],
+            [
+              "sleep"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-2",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I improve my English vocabulary?",
+          "facts": [
+            [
+              "context",
+              "sentence"
+            ],
+            [
+              "review",
+              "read",
+              "listen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-3",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is active recall?",
+          "facts": [
+            [
+              "memory"
+            ],
+            [
+              "checking",
+              "check"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-4",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is spaced repetition?",
+          "facts": [
+            [
+              "session",
+              "interval"
+            ],
+            [
+              "separat",
+              "review"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-5",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I improve my time management skills?",
+          "facts": [
+            [
+              "priorit"
+            ],
+            [
+              "schedule",
+              "plan"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-6",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between Java and C#?",
+          "facts": [
+            [
+              "java"
+            ],
+            [
+              "c"
+            ],
+            [
+              "jvm"
+            ],
+            [
+              "net"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-7",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is object-oriented programming?",
+          "facts": [
+            [
+              "object"
+            ],
+            [
+              "state",
+              "behavior"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-8",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between abstraction and encapsulation?",
+          "facts": [
+            [
+              "interface"
+            ],
+            [
+              "state",
+              "representation"
+            ],
+            [
+              "access",
+              "private"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-9",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does a relational database work?",
+          "facts": [
+            [
+              "table"
+            ],
+            [
+              "key",
+              "join"
+            ],
+            [
+              "transaction"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-10",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between SQL and NoSQL?",
+          "facts": [
+            [
+              "relational"
+            ],
+            [
+              "document",
+              "key value",
+              "graph"
+            ],
+            [
+              "schema",
+              "constraint"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-11",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is a REST API?",
+          "facts": [
+            [
+              "resource"
+            ],
+            [
+              "stateless"
+            ],
+            [
+              "http"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-12",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between TCP and UDP?",
+          "facts": [
+            [
+              "connection"
+            ],
+            [
+              "reliab"
+            ],
+            [
+              "datagram"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-13",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does photosynthesis work?",
+          "facts": [
+            [
+              "light"
+            ],
+            [
+              "atp"
+            ],
+            [
+              "carbon dioxide"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-14",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between mass and weight?",
+          "facts": [
+            [
+              "kilogram"
+            ],
+            [
+              "newton"
+            ],
+            [
+              "gravitat"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-15",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate the average of 85, 92, 76, and 88.",
+          "facts": [],
+          "values": {
+            "result": 85.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-16",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Solve the equation 3x + 9 = 24.",
+          "facts": [],
+          "values": {
+            "x": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-17",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is 15% of 850?",
+          "facts": [],
+          "values": {
+            "result": 127.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-18",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate the area of a circle with a radius of 7 cm.",
+          "facts": [],
+          "values": {
+            "area": 153.93804002589985
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-19",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between artificial intelligence and machine learning?",
+          "facts": [
+            [
+              "subset"
+            ],
+            [
+              "rule"
+            ],
+            [
+              "data"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
