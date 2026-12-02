@@ -1,46 +1,97 @@
 {
-  "verifiedAt": "2026-12-01T23:26:27.621Z",
+  "verifiedAt": "2026-12-02T02:00:23.048Z",
   "target": "Second Windows PC, independent local SQL Server Express 2025",
   "projectFolder": "D:\\Chatbots\\EducationChatbot",
   "port": 5101,
+  "codeRevisionTested": "92f1db18df2fb0fefef818a880030835e9252e0e",
   "ruleBasedOnly": true,
   "build": {
     "warnings": 0,
     "errors": 0
   },
   "regression": {
-    "correct": 132,
-    "total": 132,
+    "correct": 307,
+    "total": 307,
     "accuracyPercent": 100,
-    "fixtureSha256": "35699aa3bd893a463b0f6c9db92499a81743e94fa28bb431d5e075eba4e8facc"
+    "fixtureSha256": "c7b7b359452b366f41678684d1b8760a81627d0be7d22e1e473eed08412a5a8a",
+    "calculationAccuracyPercent": 100,
+    "contextAccuracyPercent": 100
   },
   "additional": {
-    "correct": 39,
-    "total": 40,
-    "accuracyPercent": 97.5,
-    "fixtureSha256": "3cbc8b4db5c8ec0aad24f9b351efb98f8b1b05c8ac99a36535911e8d619f947e"
+    "correct": 70,
+    "total": 70,
+    "accuracyPercent": 100,
+    "fixtureSha256": "c2c74100c70044d8999de67a8ea94dc8422c8c6e4526c84964f9f2fbbc8376c9",
+    "calculationAccuracyPercent": 100,
+    "contextAccuracyPercent": 100
   },
+  "safety": {
+    "correct": 11,
+    "total": 11,
+    "accuracyPercent": 100,
+    "fixtureSha256": "020f67da51fefccbd2226bcd24f5fdef697922863273eced0fc7b08bfc6dd6e0",
+    "calculationAccuracyPercent": 100,
+    "contextAccuracyPercent": null
+  },
+  "totalVerifiedTurns": 388,
   "publicApiSmokeChecks": 25,
   "conversationStateSurvivedAppRestart": true,
+  "sourceConversationStateSurvivedAppRestart": true,
+  "idempotentImportVerified": true,
   "sqlServiceStartType": "Automatic",
   "windowsRebootPerformed": false,
   "dataPreservation": {
     "status": "PASS",
-    "originalRemoteRowsPreserved": 2981,
+    "originalRemoteRowsPreserved": 5885,
     "allSourceDataPresentOnRemote": {
-      "Intents": 376,
-      "Categories": 5,
-      "Questions": 573,
-      "Responses": 573,
-      "Keywords": 682,
+      "Responses": 770,
+      "AlternativeQuestions": 4775,
+      "Keywords": 859,
+      "Intents": 473,
       "ChatHistory": 4,
-      "DataSources": 66,
-      "AlternativeQuestions": 3566,
       "ChatSessions": 2,
+      "DataSources": 100,
+      "Categories": 12,
+      "Questions": 770,
       "UnansweredQuestions": 0
     },
-    "remoteQuestionCount": 573
+    "remoteQuestionCount": 770
   },
+  "managedRulesSynonymsSettingsMatchSource": true,
+  "knowledgeMetrics": {
+    "runtimeCanonicalIntents": 472,
+    "intents": 473,
+    "bilingualIntents": 294,
+    "expressions": [
+      {
+        "language": "en",
+        "questions": 473,
+        "unique": 2682
+      },
+      {
+        "language": "ar",
+        "questions": 297,
+        "unique": 2860
+      }
+    ],
+    "rules": 280,
+    "synonyms": 346,
+    "imports": [
+      {
+        "version": "advanced-v5-2026-12-02",
+        "appliedAt": "2026-12-02T00:21:31.1871679",
+        "addedQuestions": 156,
+        "addedAlternatives": 2260
+      },
+      {
+        "version": "comprehensive-v9-2026-12-02",
+        "appliedAt": "2026-12-02T02:52:57.9490189",
+        "addedQuestions": 197,
+        "addedAlternatives": 1209
+      }
+    ]
+  },
+  "runsAfterSshForwardingClosed": true,
   "credentialsIncluded": false,
-  "notes": "Database backup taken before additive import. Remote original rows retained; all original-PC knowledge, answers, alternatives, sources and pre-existing history found on target. Apps launched by independent on-demand tasks. Additional suite repeated unchanged on target, with no tuning. Computer reboot was not performed."
+  "notes": "Both source and second-PC original records preserved. All source questions, answers, alternatives, keywords, sources and pre-existing histories present on target; target-specific histories retained. SQL IDs/import audit logs may differ between installations. Preserved normalization-era synonym rows were copied additively; a missing legacy-topic keyword was copied without altering old records. Private database backups and credentials stay outside Git. Regression fixtures are authored, not an external blind benchmark. Windows was not rebooted."
 }

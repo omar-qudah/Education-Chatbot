@@ -1,0 +1,48 @@
+{
+  "project": "EducationChatbot",
+  "scenarioCount": 11,
+  "totalTurns": 11,
+  "correctTurns": 11,
+  "accuracyPercent": 100,
+  "intentRecognitionAccuracyPercent": 100,
+  "knowledgeIntentAccuracyPercent": null,
+  "semanticAnswerChecks": {
+    "correct": 0,
+    "total": 0,
+    "accuracyPercent": null
+  },
+  "parameterExtraction": {
+    "correct": 0,
+    "total": 0,
+    "accuracyPercent": null
+  },
+  "calculationAccuracyPercent": 100,
+  "calculationCases": 9,
+  "contextAccuracyPercent": null,
+  "rejectionAccuracyPercent": 100,
+  "inDomainCorrectPercent": 100,
+  "inDomainCoveragePercent": 100,
+  "fallbackRatePercent": 18.18,
+  "incorrectAcceptedAnswerRatePercent": 0,
+  "categories": {
+    "calculation": {
+      "correct": 9,
+      "total": 9
+    },
+    "validation": {
+      "correct": 2,
+      "total": 2
+    }
+  },
+  "latencyMs": {
+    "average": 8.53669090909091,
+    "median": 1.6064,
+    "p95": 77.0263,
+    "batchWallAverageIncludingGraphLoad": 45.99510909090909
+  },
+  "fixtureSha256": "020f67da51fefccbd2226bcd24f5fdef697922863273eced0fc7b08bfc6dd6e0",
+  "intentLabelEquivalence": "Case, diacritics and punctuation normalized consistently; no semantic label remapping.",
+  "evaluatedAt": "2026-12-02T01:59:17.829Z",
+  "limitations": "Targeted numeric token, punctuation, diacritic, currency, unit and unsupported-syntax regression tests. No test questions are imported into the knowledge base.",
+  "failures": []
+}
